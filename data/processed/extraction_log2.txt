@@ -1,0 +1,20 @@
+ASIANPAINT   waiting for its labels
+PIDILITIND   waiting for its labels
+MRF          3 items, 9 model pages, 7s
+APOLLOTYRE   6 items, 9 model pages, 19s
+INDIGO       3 items, 9 model pages, 9s
+RELIANCE     5 items, 10 model pages, 497s
+ONGC         7 items, 10 model pages, 744s
+BPCL         waiting for its labels
+BAJAJ-AUTO   2 items, 7 model pages, 14s
+BRITANNIA    4 items, 8 model pages, 10s
+SUNPHARMA    1 items, 9 model pages, 127s
+ULTRACEMCO   5 items, 9 model pages, 26s
+LT           8 items, 11 model pages, 29s
+ADANIPORTS   5 items, 8 model pages, 24s
+NTPC         4 items, 7 model pages, 435s
+HDFCBANK     2 items, 11 model pages, 846s
+ICICIBANK    2 items, 5 model pages, 616s
+SBIN         1 items, 7 model pages, 311s
+BAJFINANCE   1 items, 7 model pages, 246s
+stores: 16 companies, 42 exposures, 3896 passages

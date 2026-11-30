@@ -1,0 +1,848 @@
+[
+ {
+  "symbol": "ADANIPORTS",
+  "type": "commodity",
+  "factor": "coal",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "ADANIPORTS-coal"
+ },
+ {
+  "symbol": "ADANIPORTS",
+  "type": "currency",
+  "factor": "eur",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "ADANIPORTS-eur"
+ },
+ {
+  "symbol": "ADANIPORTS",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "ADANIPORTS-interest_rate"
+ },
+ {
+  "symbol": "ADANIPORTS",
+  "type": "currency",
+  "factor": "jpy",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "ADANIPORTS-jpy"
+ },
+ {
+  "symbol": "ADANIPORTS",
+  "type": "currency",
+  "factor": "usd",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "ADANIPORTS-usd"
+ },
+ {
+  "symbol": "APOLLOTYRE",
+  "type": "commodity",
+  "factor": "crude_oil",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "APOLLOTYRE-crude_oil"
+ },
+ {
+  "symbol": "APOLLOTYRE",
+  "type": "commodity",
+  "factor": "natural_rubber",
+  "direction": -1,
+  "materiality": 0.15170297208822262,
+  "hedged": 0.0,
+  "evidence_id": "APOLLOTYRE-natural_rubber"
+ },
+ {
+  "symbol": "ASIANPAINT",
+  "type": "currency",
+  "factor": "eur",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "ASIANPAINT-eur"
+ },
+ {
+  "symbol": "ASIANPAINT",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "ASIANPAINT-interest_rate"
+ },
+ {
+  "symbol": "ASIANPAINT",
+  "type": "currency",
+  "factor": "jpy",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "ASIANPAINT-jpy"
+ },
+ {
+  "symbol": "ASIANPAINT",
+  "type": "currency",
+  "factor": "usd",
+  "direction": 1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "ASIANPAINT-usd"
+ },
+ {
+  "symbol": "BAJAJ-AUTO",
+  "type": "currency",
+  "factor": "usd",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "BAJAJ-AUTO-usd"
+ },
+ {
+  "symbol": "BAJFINANCE",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": 1.0,
+  "hedged": null,
+  "evidence_id": "BAJFINANCE-interest_rate"
+ },
+ {
+  "symbol": "BPCL",
+  "type": "commodity",
+  "factor": "crude_oil",
+  "direction": -1,
+  "materiality": 0.03391889530012019,
+  "hedged": 0.0966,
+  "evidence_id": "BPCL-crude_oil"
+ },
+ {
+  "symbol": "BPCL",
+  "type": "commodity",
+  "factor": "diesel",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "BPCL-diesel"
+ },
+ {
+  "symbol": "BRITANNIA",
+  "type": "commodity",
+  "factor": "coffee_cocoa",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "BRITANNIA-coffee_cocoa"
+ },
+ {
+  "symbol": "BRITANNIA",
+  "type": "currency",
+  "factor": "eur",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "BRITANNIA-eur"
+ },
+ {
+  "symbol": "BRITANNIA",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "BRITANNIA-interest_rate"
+ },
+ {
+  "symbol": "BRITANNIA",
+  "type": "commodity",
+  "factor": "sugar",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "BRITANNIA-sugar"
+ },
+ {
+  "symbol": "BRITANNIA",
+  "type": "currency",
+  "factor": "usd",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "BRITANNIA-usd"
+ },
+ {
+  "symbol": "BRITANNIA",
+  "type": "commodity",
+  "factor": "wheat",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "BRITANNIA-wheat"
+ },
+ {
+  "symbol": "COALINDIA",
+  "type": "commodity",
+  "factor": "coal",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "COALINDIA-coal"
+ },
+ {
+  "symbol": "COALINDIA",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "COALINDIA-interest_rate"
+ },
+ {
+  "symbol": "DRREDDY",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": 0.024329200861416683,
+  "hedged": null,
+  "evidence_id": "DRREDDY-interest_rate"
+ },
+ {
+  "symbol": "HDFCBANK",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "HDFCBANK-interest_rate"
+ },
+ {
+  "symbol": "HDFCBANK",
+  "type": "commodity",
+  "factor": "precious_metals",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "HDFCBANK-precious_metals"
+ },
+ {
+  "symbol": "HINDALCO",
+  "type": "commodity",
+  "factor": "aluminium",
+  "direction": -1,
+  "materiality": null,
+  "hedged": 0.41,
+  "evidence_id": "HINDALCO-aluminium"
+ },
+ {
+  "symbol": "HINDALCO",
+  "type": "commodity",
+  "factor": "coal",
+  "direction": null,
+  "materiality": null,
+  "hedged": 0.0,
+  "evidence_id": "HINDALCO-coal"
+ },
+ {
+  "symbol": "HINDALCO",
+  "type": "commodity",
+  "factor": "copper",
+  "direction": -1,
+  "materiality": null,
+  "hedged": 0.22,
+  "evidence_id": "HINDALCO-copper"
+ },
+ {
+  "symbol": "HINDALCO",
+  "type": "currency",
+  "factor": "eur",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "HINDALCO-eur"
+ },
+ {
+  "symbol": "HINDALCO",
+  "type": "currency",
+  "factor": "gbp",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "HINDALCO-gbp"
+ },
+ {
+  "symbol": "HINDALCO",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "HINDALCO-interest_rate"
+ },
+ {
+  "symbol": "HINDALCO",
+  "type": "currency",
+  "factor": "jpy",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "HINDALCO-jpy"
+ },
+ {
+  "symbol": "HINDALCO",
+  "type": "commodity",
+  "factor": "precious_metals",
+  "direction": null,
+  "materiality": null,
+  "hedged": 1.0,
+  "evidence_id": "HINDALCO-precious_metals"
+ },
+ {
+  "symbol": "HINDALCO",
+  "type": "currency",
+  "factor": "usd",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "HINDALCO-usd"
+ },
+ {
+  "symbol": "HINDUNILVR",
+  "type": "commodity",
+  "factor": "crude_oil",
+  "direction": null,
+  "materiality": 0.06291091712742193,
+  "hedged": 0.29,
+  "evidence_id": "HINDUNILVR-crude_oil"
+ },
+ {
+  "symbol": "HINDUNILVR",
+  "type": "currency",
+  "factor": "eur",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "HINDUNILVR-eur"
+ },
+ {
+  "symbol": "HINDUNILVR",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "HINDUNILVR-interest_rate"
+ },
+ {
+  "symbol": "HINDUNILVR",
+  "type": "commodity",
+  "factor": "tea",
+  "direction": null,
+  "materiality": 0.049571457993377796,
+  "hedged": null,
+  "evidence_id": "HINDUNILVR-tea"
+ },
+ {
+  "symbol": "HINDUNILVR",
+  "type": "currency",
+  "factor": "usd",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "HINDUNILVR-usd"
+ },
+ {
+  "symbol": "ICICIBANK",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "ICICIBANK-interest_rate"
+ },
+ {
+  "symbol": "ICICIBANK",
+  "type": "commodity",
+  "factor": "precious_metals",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "ICICIBANK-precious_metals"
+ },
+ {
+  "symbol": "INDIGO",
+  "type": "commodity",
+  "factor": "aviation_turbine_fuel",
+  "direction": -1,
+  "materiality": 0.32421237356580024,
+  "hedged": null,
+  "evidence_id": "INDIGO-aviation_turbine_fuel"
+ },
+ {
+  "symbol": "INDIGO",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": 0.2107560495972298,
+  "hedged": null,
+  "evidence_id": "INDIGO-interest_rate"
+ },
+ {
+  "symbol": "INFY",
+  "type": "currency",
+  "factor": "eur",
+  "direction": null,
+  "materiality": 0.07234186146389349,
+  "hedged": null,
+  "evidence_id": "INFY-eur"
+ },
+ {
+  "symbol": "INFY",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "INFY-interest_rate"
+ },
+ {
+  "symbol": "INFY",
+  "type": "currency",
+  "factor": "usd",
+  "direction": null,
+  "materiality": 0.16455610773667095,
+  "hedged": null,
+  "evidence_id": "INFY-usd"
+ },
+ {
+  "symbol": "ITC",
+  "type": "currency",
+  "factor": "eur",
+  "direction": null,
+  "materiality": 0.12245530431702743,
+  "hedged": null,
+  "evidence_id": "ITC-eur"
+ },
+ {
+  "symbol": "ITC",
+  "type": "currency",
+  "factor": "gbp",
+  "direction": null,
+  "materiality": 0.08157918038461229,
+  "hedged": null,
+  "evidence_id": "ITC-gbp"
+ },
+ {
+  "symbol": "ITC",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "ITC-interest_rate"
+ },
+ {
+  "symbol": "LT",
+  "type": "commodity",
+  "factor": "aluminium",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "LT-aluminium"
+ },
+ {
+  "symbol": "LT",
+  "type": "commodity",
+  "factor": "coal",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "LT-coal"
+ },
+ {
+  "symbol": "LT",
+  "type": "commodity",
+  "factor": "copper",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "LT-copper"
+ },
+ {
+  "symbol": "LT",
+  "type": "currency",
+  "factor": "eur",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "LT-eur"
+ },
+ {
+  "symbol": "LT",
+  "type": "currency",
+  "factor": "gbp",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "LT-gbp"
+ },
+ {
+  "symbol": "LT",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "LT-interest_rate"
+ },
+ {
+  "symbol": "LT",
+  "type": "currency",
+  "factor": "jpy",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "LT-jpy"
+ },
+ {
+  "symbol": "LT",
+  "type": "commodity",
+  "factor": "steel",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "LT-steel"
+ },
+ {
+  "symbol": "LT",
+  "type": "currency",
+  "factor": "usd",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "LT-usd"
+ },
+ {
+  "symbol": "M&M",
+  "type": "currency",
+  "factor": "eur",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "M&M-eur"
+ },
+ {
+  "symbol": "M&M",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "M&M-interest_rate"
+ },
+ {
+  "symbol": "M&M",
+  "type": "currency",
+  "factor": "jpy",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "M&M-jpy"
+ },
+ {
+  "symbol": "M&M",
+  "type": "commodity",
+  "factor": "steel",
+  "direction": null,
+  "materiality": null,
+  "hedged": 0.0,
+  "evidence_id": "M&M-steel"
+ },
+ {
+  "symbol": "M&M",
+  "type": "currency",
+  "factor": "usd",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "M&M-usd"
+ },
+ {
+  "symbol": "MARUTI",
+  "type": "currency",
+  "factor": "eur",
+  "direction": -1,
+  "materiality": 1.0,
+  "hedged": null,
+  "evidence_id": "MARUTI-eur"
+ },
+ {
+  "symbol": "MARUTI",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": 1.0,
+  "hedged": null,
+  "evidence_id": "MARUTI-interest_rate"
+ },
+ {
+  "symbol": "MARUTI",
+  "type": "currency",
+  "factor": "jpy",
+  "direction": -1,
+  "materiality": 1.0,
+  "hedged": null,
+  "evidence_id": "MARUTI-jpy"
+ },
+ {
+  "symbol": "MARUTI",
+  "type": "currency",
+  "factor": "usd",
+  "direction": -1,
+  "materiality": 1.0,
+  "hedged": null,
+  "evidence_id": "MARUTI-usd"
+ },
+ {
+  "symbol": "MRF",
+  "type": "commodity",
+  "factor": "natural_rubber",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "MRF-natural_rubber"
+ },
+ {
+  "symbol": "NESTLEIND",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "NESTLEIND-interest_rate"
+ },
+ {
+  "symbol": "NTPC",
+  "type": "currency",
+  "factor": "eur",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "NTPC-eur"
+ },
+ {
+  "symbol": "NTPC",
+  "type": "currency",
+  "factor": "jpy",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "NTPC-jpy"
+ },
+ {
+  "symbol": "ONGC",
+  "type": "commodity",
+  "factor": "crude_oil",
+  "direction": -1,
+  "materiality": 0.13784692892759018,
+  "hedged": null,
+  "evidence_id": "ONGC-crude_oil"
+ },
+ {
+  "symbol": "ONGC",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": 0.06633889593723176,
+  "hedged": null,
+  "evidence_id": "ONGC-interest_rate"
+ },
+ {
+  "symbol": "PIDILITIND",
+  "type": "commodity",
+  "factor": "aluminium",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "PIDILITIND-aluminium"
+ },
+ {
+  "symbol": "PIDILITIND",
+  "type": "commodity",
+  "factor": "crude_oil",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "PIDILITIND-crude_oil"
+ },
+ {
+  "symbol": "PIDILITIND",
+  "type": "currency",
+  "factor": "eur",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "PIDILITIND-eur"
+ },
+ {
+  "symbol": "PIDILITIND",
+  "type": "currency",
+  "factor": "gbp",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "PIDILITIND-gbp"
+ },
+ {
+  "symbol": "PIDILITIND",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "PIDILITIND-interest_rate"
+ },
+ {
+  "symbol": "PIDILITIND",
+  "type": "currency",
+  "factor": "usd",
+  "direction": null,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "PIDILITIND-usd"
+ },
+ {
+  "symbol": "RELIANCE",
+  "type": "commodity",
+  "factor": "crude_oil",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "RELIANCE-crude_oil"
+ },
+ {
+  "symbol": "SBIN",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "SBIN-interest_rate"
+ },
+ {
+  "symbol": "SUNPHARMA",
+  "type": "currency",
+  "factor": "eur",
+  "direction": -1,
+  "materiality": 0.02111892250892191,
+  "hedged": null,
+  "evidence_id": "SUNPHARMA-eur"
+ },
+ {
+  "symbol": "SUNPHARMA",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "SUNPHARMA-interest_rate"
+ },
+ {
+  "symbol": "SUNPHARMA",
+  "type": "currency",
+  "factor": "jpy",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "SUNPHARMA-jpy"
+ },
+ {
+  "symbol": "SUNPHARMA",
+  "type": "currency",
+  "factor": "usd",
+  "direction": -1,
+  "materiality": 0.2125743936107652,
+  "hedged": null,
+  "evidence_id": "SUNPHARMA-usd"
+ },
+ {
+  "symbol": "TATASTEEL",
+  "type": "commodity",
+  "factor": "coal",
+  "direction": -1,
+  "materiality": 0.1760231505985738,
+  "hedged": 0.030699999999999998,
+  "evidence_id": "TATASTEEL-coal"
+ },
+ {
+  "symbol": "TATASTEEL",
+  "type": "currency",
+  "factor": "eur",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "TATASTEEL-eur"
+ },
+ {
+  "symbol": "TATASTEEL",
+  "type": "currency",
+  "factor": "gbp",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "TATASTEEL-gbp"
+ },
+ {
+  "symbol": "TATASTEEL",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": 0.07945144406748554,
+  "hedged": null,
+  "evidence_id": "TATASTEEL-interest_rate"
+ },
+ {
+  "symbol": "TATASTEEL",
+  "type": "commodity",
+  "factor": "steel",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "TATASTEEL-steel"
+ },
+ {
+  "symbol": "TATASTEEL",
+  "type": "currency",
+  "factor": "usd",
+  "direction": -1,
+  "materiality": 0.05744251326587917,
+  "hedged": null,
+  "evidence_id": "TATASTEEL-usd"
+ },
+ {
+  "symbol": "ULTRACEMCO",
+  "type": "commodity",
+  "factor": "coal",
+  "direction": -1,
+  "materiality": null,
+  "hedged": null,
+  "evidence_id": "ULTRACEMCO-coal"
+ },
+ {
+  "symbol": "ULTRACEMCO",
+  "type": "interest_rate",
+  "factor": "interest_rate",
+  "direction": -1,
+  "materiality": 0.14366574054971665,
+  "hedged": null,
+  "evidence_id": "ULTRACEMCO-interest_rate"
+ }
+]

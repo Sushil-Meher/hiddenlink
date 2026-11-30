@@ -1,0 +1,34 @@
+
+ASIANPAINT: revenue None stats {}
+  ok     eur                    grade A p203 amount 114.54 WRONG DIRECTION None [row]
+  ok     interest_rate          grade A p203 amount 6812.8 WRONG DIRECTION None [row]
+  (opt)  jpy                    found; optional, not scored
+  ok     usd                    grade A p255 amount 1240.18 right DIRECTION None [row]
+
+INDIGO: revenue {'amount': 808029.0, 'unit': 'million', 'crore': 80802.90000000001, 'page': 233} stats {}
+  ok     aviation_turbine_fuel  grade B p233 amount 261973.0 right [cost_line]
+  ok     interest_rate          grade A p283 amount 170297.0 right DIRECTION None [row]
+  MISSED usd                    (label grade A)
+
+APOLLOTYRE: revenue {'amount': 261234.17, 'unit': 'million', 'crore': 26123.417, 'page': 264} stats {}
+  MISSED carbon_black           (label grade C)
+  MISSED crude_oil              (label grade C)
+  ok     eur                    grade A p311 amount 1249.93 right [row]
+  ok     gbp                    grade A p311 amount 33.14 right [row]
+  ok     interest_rate          grade A p312 amount 4611.69 right DIRECTION None [row]
+  ok     natural_rubber         grade A p176 amount 3963.0 right [table]
+  MISSED synthetic_rubber       (label grade C)
+  ok     usd                    grade A p311 amount 1557.03 right [row]
+
+TCS: revenue {'amount': 214853.0, 'unit': 'crore', 'crore': 214853.0, 'page': 253} stats {}
+  (opt)  eur                    found; optional, not scored
+  (opt)  gbp                    found; optional, not scored
+  ok     usd                    grade A p200 amount 2753.0 WRONG [row]
+
+PIDILITIND: revenue None stats {}
+  MISSED aluminium              (label grade C)
+  MISSED crude_oil              (label grade C)
+  ok     interest_rate          grade A p143 amount 1286.78  [row]
+  MISSED usd                    (label grade A)
+
+precision 12/12  recall 12/19  amount 8/11  direction 7/12  hedge 12/12

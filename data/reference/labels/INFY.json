@@ -1,0 +1,62 @@
+{
+ "symbol": "INFY",
+ "report": "FY2024-25",
+ "annotator": "claude-opus-5-5",
+ "checked_by_person": null,
+ "labelled_before_extraction": true,
+ "unit": "crore",
+ "labels": [
+  {
+   "type": "currency",
+   "factor": "usd",
+   "grade": "A",
+   "directions_ok": [
+    1,
+    null
+   ],
+   "amounts_ok": [
+    13667,
+    26821,
+    13154
+   ],
+   "hedged": null,
+   "pages_ok": [
+    304
+   ],
+   "quote": "Net financial assets 26,821 11,791 2,228 1,356 3,090 45,286",
+   "why": "Net USD financial assets Rs 13,667 crore; margins are hurt when the rupee appreciates"
+  },
+  {
+   "type": "currency",
+   "factor": "eur",
+   "grade": "A",
+   "directions_ok": [
+    1,
+    null
+   ],
+   "amounts_ok": [
+    8025,
+    11791,
+    3766
+   ],
+   "hedged": null,
+   "pages_ok": [
+    304
+   ],
+   "quote": "Net financial assets 26,821 11,791 2,228 1,356 3,090 45,286",
+   "why": "Net euro assets Rs 8,025 crore"
+  }
+ ],
+ "optional": [
+  "gbp",
+  "interest_rate"
+ ],
+ "negatives": [
+  {
+   "type": "commodity",
+   "page": 113,
+   "quote": "The Company does not deal in commodities"
+  }
+ ],
+ "note": "Australian dollar exposure is printed but not a factor in our list."
+}

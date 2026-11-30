@@ -1,0 +1,39 @@
+{
+ "symbol": "HDFCBANK",
+ "report": "FY2024-25",
+ "annotator": "claude-opus-5-5",
+ "checked_by_person": null,
+ "labelled_before_extraction": true,
+ "unit": "crore",
+ "labels": [
+  {
+   "type": "commodity",
+   "factor": "precious_metals",
+   "grade": "C",
+   "directions_ok": [
+    null
+   ],
+   "amounts_ok": [],
+   "hedged": null,
+   "pages_ok": [
+    586
+   ],
+   "quote": "Currently, the Bank has open exposure in Precious Metals i.e., Gold / Silver",
+   "why": "Open position from Gold Monetization Scheme deposits"
+  }
+ ],
+ "optional": [
+  "interest_rate",
+  "usd"
+ ],
+ "negatives": [],
+ "note": "A bank's interest-rate and currency figures (IRRBB, open position) are published in Basel III Pillar 3 disclosures, outside the annual report.",
+ "changes": [
+  {
+   "on": "2026-11-27",
+   "by": "person check",
+   "change": "interest_rate moved from label to optional",
+   "why": "The page describes managing interest rate risk, not an effect on profit or value."
+  }
+ ]
+}

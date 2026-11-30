@@ -1,0 +1,17 @@
+2026-11-27 05:38:38  overnight run started
+2026-11-27 05:38:41  start extract scripts/run_extraction.py
+2026-11-27 06:46:20  done  extract in 68 min
+2026-11-27 06:46:26  freeze written: data\reference\eval_freeze.json
+2026-11-27 06:46:30  start e1_dev scripts/eval_e1.py dev
+2026-11-27 06:49:01  done  e1_dev in 3 min
+2026-11-27 06:49:03  start e1_test scripts/eval_e1.py test
+2026-11-27 07:05:53  done  e1_test in 17 min
+2026-11-27 07:05:55  start e2_test scripts/eval_e2.py test --provider ollama
+2026-11-27 09:27:27  done  e2_test in 142 min
+2026-11-27 09:27:30  start e2_test_retry scripts/eval_e2.py test --provider ollama
+2026-11-27 09:27:48  done  e2_test_retry in 0 min
+2026-11-27 09:27:50  start e2_dev scripts/eval_e2.py dev --provider ollama
+2026-11-27 10:13:07  done  e2_dev in 45 min
+2026-11-27 10:13:09  start e2_dev_retry scripts/eval_e2.py dev --provider ollama
+2026-11-27 10:13:39  done  e2_dev_retry in 1 min
+2026-11-27 10:13:39  overnight run finished

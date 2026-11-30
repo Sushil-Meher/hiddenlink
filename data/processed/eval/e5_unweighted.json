@@ -1,0 +1,503 @@
+{
+ "2024-03-28": {
+  "from": "2024-04-01",
+  "to": "2024-10-03",
+  "portfolios": 1000,
+  "hidden_links_used": false,
+  "future_vol": {
+   "health": {
+    "spearman": -0.534,
+    "ci95": [
+     -0.576,
+     -0.488
+    ]
+   },
+   "health_without_price_risk": {
+    "spearman": -0.468,
+    "ci95": [
+     -0.513,
+     -0.419
+    ]
+   },
+   "hhi": {
+    "spearman": 0.313,
+    "ci95": [
+     0.259,
+     0.366
+    ]
+   },
+   "past_vol": {
+    "spearman": 0.801,
+    "ci95": [
+     0.774,
+     0.824
+    ]
+   },
+   "health_beyond_past_vol": 0.299,
+   "structure_beyond_past_vol": 0.253
+  },
+  "future_worst_fall": {
+   "health": {
+    "spearman": -0.498,
+    "ci95": [
+     -0.545,
+     -0.452
+    ]
+   },
+   "health_without_price_risk": {
+    "spearman": -0.45,
+    "ci95": [
+     -0.499,
+     -0.401
+    ]
+   },
+   "hhi": {
+    "spearman": 0.304,
+    "ci95": [
+     0.245,
+     0.359
+    ]
+   },
+   "past_vol": {
+    "spearman": 0.699,
+    "ci95": [
+     0.66,
+     0.731
+    ]
+   },
+   "health_beyond_past_vol": 0.143,
+   "structure_beyond_past_vol": 0.101
+  }
+ },
+ "2024-09-30": {
+  "from": "2024-10-01",
+  "to": "2025-04-02",
+  "portfolios": 1000,
+  "hidden_links_used": false,
+  "future_vol": {
+   "health": {
+    "spearman": -0.722,
+    "ci95": [
+     -0.752,
+     -0.689
+    ]
+   },
+   "health_without_price_risk": {
+    "spearman": -0.666,
+    "ci95": [
+     -0.7,
+     -0.631
+    ]
+   },
+   "hhi": {
+    "spearman": 0.53,
+    "ci95": [
+     0.481,
+     0.574
+    ]
+   },
+   "past_vol": {
+    "spearman": 0.841,
+    "ci95": [
+     0.818,
+     0.862
+    ]
+   },
+   "health_beyond_past_vol": -0.167,
+   "structure_beyond_past_vol": -0.184
+  },
+  "future_worst_fall": {
+   "health": {
+    "spearman": -0.114,
+    "ci95": [
+     -0.177,
+     -0.053
+    ]
+   },
+   "health_without_price_risk": {
+    "spearman": -0.107,
+    "ci95": [
+     -0.168,
+     -0.042
+    ]
+   },
+   "hhi": {
+    "spearman": 0.134,
+    "ci95": [
+     0.073,
+     0.196
+    ]
+   },
+   "past_vol": {
+    "spearman": 0.112,
+    "ci95": [
+     0.054,
+     0.172
+    ]
+   },
+   "health_beyond_past_vol": -0.041,
+   "structure_beyond_past_vol": -0.039
+  }
+ },
+ "2025-03-28": {
+  "from": "2025-04-01",
+  "to": "2025-10-01",
+  "portfolios": 1000,
+  "hidden_links_used": false,
+  "future_vol": {
+   "health": {
+    "spearman": -0.619,
+    "ci95": [
+     -0.659,
+     -0.577
+    ]
+   },
+   "health_without_price_risk": {
+    "spearman": -0.572,
+    "ci95": [
+     -0.616,
+     -0.524
+    ]
+   },
+   "hhi": {
+    "spearman": 0.467,
+    "ci95": [
+     0.419,
+     0.515
+    ]
+   },
+   "past_vol": {
+    "spearman": 0.731,
+    "ci95": [
+     0.697,
+     0.762
+    ]
+   },
+   "health_beyond_past_vol": -0.078,
+   "structure_beyond_past_vol": -0.075
+  },
+  "future_worst_fall": {
+   "health": {
+    "spearman": -0.425,
+    "ci95": [
+     -0.474,
+     -0.372
+    ]
+   },
+   "health_without_price_risk": {
+    "spearman": -0.391,
+    "ci95": [
+     -0.442,
+     -0.337
+    ]
+   },
+   "hhi": {
+    "spearman": 0.335,
+    "ci95": [
+     0.277,
+     0.391
+    ]
+   },
+   "past_vol": {
+    "spearman": 0.47,
+    "ci95": [
+     0.416,
+     0.517
+    ]
+   },
+   "health_beyond_past_vol": -0.09,
+   "structure_beyond_past_vol": -0.077
+  }
+ },
+ "2025-09-30": {
+  "from": "2025-10-01",
+  "to": "2026-04-08",
+  "portfolios": 1000,
+  "hidden_links_used": true,
+  "future_vol": {
+   "health": {
+    "spearman": -0.378,
+    "ci95": [
+     -0.43,
+     -0.322
+    ]
+   },
+   "health_without_price_risk": {
+    "spearman": -0.312,
+    "ci95": [
+     -0.373,
+     -0.255
+    ]
+   },
+   "hhi": {
+    "spearman": 0.459,
+    "ci95": [
+     0.408,
+     0.507
+    ]
+   },
+   "past_vol": {
+    "spearman": 0.66,
+    "ci95": [
+     0.619,
+     0.696
+    ]
+   },
+   "health_beyond_past_vol": -0.026,
+   "structure_beyond_past_vol": -0.062
+  },
+  "future_worst_fall": {
+   "health": {
+    "spearman": 0.059,
+    "ci95": [
+     -0.005,
+     0.123
+    ]
+   },
+   "health_without_price_risk": {
+    "spearman": 0.048,
+    "ci95": [
+     -0.018,
+     0.108
+    ]
+   },
+   "hhi": {
+    "spearman": 0.184,
+    "ci95": [
+     0.126,
+     0.245
+    ]
+   },
+   "past_vol": {
+    "spearman": 0.034,
+    "ci95": [
+     -0.03,
+     0.098
+    ]
+   },
+   "health_beyond_past_vol": 0.093,
+   "structure_beyond_past_vol": 0.068
+  }
+ },
+ "2026-03-31": {
+  "from": "2026-04-02",
+  "to": "2026-10-05",
+  "portfolios": 1000,
+  "hidden_links_used": true,
+  "future_vol": {
+   "health": {
+    "spearman": -0.245,
+    "ci95": [
+     -0.307,
+     -0.182
+    ]
+   },
+   "health_without_price_risk": {
+    "spearman": -0.172,
+    "ci95": [
+     -0.236,
+     -0.106
+    ]
+   },
+   "hhi": {
+    "spearman": 0.549,
+    "ci95": [
+     0.502,
+     0.592
+    ]
+   },
+   "past_vol": {
+    "spearman": 0.454,
+    "ci95": [
+     0.4,
+     0.507
+    ]
+   },
+   "health_beyond_past_vol": -0.0,
+   "structure_beyond_past_vol": 0.018
+  },
+  "future_worst_fall": {
+   "health": {
+    "spearman": -0.167,
+    "ci95": [
+     -0.227,
+     -0.102
+    ]
+   },
+   "health_without_price_risk": {
+    "spearman": -0.131,
+    "ci95": [
+     -0.194,
+     -0.068
+    ]
+   },
+   "hhi": {
+    "spearman": 0.375,
+    "ci95": [
+     0.322,
+     0.431
+    ]
+   },
+   "past_vol": {
+    "spearman": 0.063,
+    "ci95": [
+     -0.002,
+     0.124
+    ]
+   },
+   "health_beyond_past_vol": -0.158,
+   "structure_beyond_past_vol": -0.116
+  }
+ },
+ "2026-05-15": {
+  "from": "2026-05-18",
+  "to": "2026-11-17",
+  "portfolios": 1000,
+  "hidden_links_used": true,
+  "future_vol": {
+   "health": {
+    "spearman": -0.288,
+    "ci95": [
+     -0.348,
+     -0.227
+    ]
+   },
+   "health_without_price_risk": {
+    "spearman": -0.21,
+    "ci95": [
+     -0.277,
+     -0.143
+    ]
+   },
+   "hhi": {
+    "spearman": 0.598,
+    "ci95": [
+     0.554,
+     0.638
+    ]
+   },
+   "past_vol": {
+    "spearman": 0.495,
+    "ci95": [
+     0.444,
+     0.543
+    ]
+   },
+   "health_beyond_past_vol": -0.028,
+   "structure_beyond_past_vol": -0.008
+  },
+  "future_worst_fall": {
+   "health": {
+    "spearman": -0.252,
+    "ci95": [
+     -0.314,
+     -0.192
+    ]
+   },
+   "health_without_price_risk": {
+    "spearman": -0.198,
+    "ci95": [
+     -0.262,
+     -0.135
+    ]
+   },
+   "hhi": {
+    "spearman": 0.37,
+    "ci95": [
+     0.316,
+     0.423
+    ]
+   },
+   "past_vol": {
+    "spearman": 0.186,
+    "ci95": [
+     0.122,
+     0.248
+    ]
+   },
+   "health_beyond_past_vol": -0.183,
+   "structure_beyond_past_vol": -0.136
+  }
+ },
+ "stability_weights_plus_minus_20pct": {
+  "as_of": "2025-09-30",
+  "spearman": 0.9851,
+  "target": 0.9
+ },
+ "summary": {
+  "future_vol": {
+   "health": [
+    -0.534,
+    -0.722,
+    -0.619,
+    -0.378,
+    -0.245,
+    -0.288
+   ],
+   "health_without_price_risk": [
+    -0.468,
+    -0.666,
+    -0.572,
+    -0.312,
+    -0.172,
+    -0.21
+   ],
+   "hhi": [
+    0.313,
+    0.53,
+    0.467,
+    0.459,
+    0.549,
+    0.598
+   ],
+   "past_vol": [
+    0.801,
+    0.841,
+    0.731,
+    0.66,
+    0.454,
+    0.495
+   ],
+   "health_better_than_hhi_dates": 3,
+   "health_better_than_past_vol_dates": 0
+  },
+  "future_worst_fall": {
+   "health": [
+    -0.498,
+    -0.114,
+    -0.425,
+    0.059,
+    -0.167,
+    -0.252
+   ],
+   "health_without_price_risk": [
+    -0.45,
+    -0.107,
+    -0.391,
+    0.048,
+    -0.131,
+    -0.198
+   ],
+   "hhi": [
+    0.304,
+    0.134,
+    0.335,
+    0.184,
+    0.375,
+    0.37
+   ],
+   "past_vol": [
+    0.699,
+    0.112,
+    0.47,
+    0.034,
+    0.063,
+    0.186
+   ],
+   "health_better_than_hhi_dates": 2,
+   "health_better_than_past_vol_dates": 3
+  }
+ },
+ "note": "Spearman rank correlations over random portfolios of 3-12 of the 30 stocks. A good health score has a negative correlation with future volatility and future worst fall. 'beyond past vol' is the partial rank correlation after removing what past volatility already explains.",
+ "hidden_link_score": "cross-sector score, not weighted"
+}

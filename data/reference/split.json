@@ -1,0 +1,54 @@
+{
+  "seed": 20261126,
+  "dev": [
+    "APOLLOTYRE",
+    "ASIANPAINT",
+    "BAJAJ-AUTO",
+    "INDIGO",
+    "M&M",
+    "MARUTI",
+    "ONGC",
+    "PIDILITIND",
+    "SBIN",
+    "TCS"
+  ],
+  "dev_labelled": [
+    "ASIANPAINT",
+    "INDIGO",
+    "APOLLOTYRE",
+    "TCS",
+    "PIDILITIND"
+  ],
+  "test": [
+    "ADANIPORTS",
+    "BAJFINANCE",
+    "BPCL",
+    "BRITANNIA",
+    "COALINDIA",
+    "DRREDDY",
+    "HDFCBANK",
+    "HINDALCO",
+    "HINDUNILVR",
+    "ICICIBANK",
+    "INFY",
+    "ITC",
+    "LT",
+    "MRF",
+    "NESTLEIND",
+    "NTPC",
+    "RELIANCE",
+    "SUNPHARMA",
+    "TATASTEEL",
+    "ULTRACEMCO"
+  ],
+  "test_labelled": [
+    "BAJFINANCE",
+    "BPCL",
+    "DRREDDY",
+    "HDFCBANK",
+    "HINDALCO",
+    "ICICIBANK",
+    "INFY",
+    "TATASTEEL"
+  ]
+}

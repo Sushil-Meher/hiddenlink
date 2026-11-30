@@ -1,0 +1,17 @@
+
+INDIGO: revenue {'amount': 808029.0, 'unit': 'million', 'crore': 80802.90000000001, 'page': 233} stats {'pages': 10, 'proposed': 19, 'rejected': 10, 'reasons': {'quote does not mention the factor': 2, 'factor not recognised': 7, 'quote does not contain the amount': 1}, 'truncated': 0}
+  ok     aviation_turbine_fuel  grade B p233 amount 261973.0 right [cost_line]
+  ok     interest_rate          grade C p283 amount None WRONG [model]
+  ok     usd                    grade A p285 amount 27 WRONG [model]
+
+APOLLOTYRE: revenue {'amount': 261234.17, 'unit': 'million', 'crore': 26123.417, 'page': 264} stats {'pages': 11, 'proposed': 34, 'rejected': 24, 'reasons': {'factor not recognised': 14, 'quote does not mention the factor': 10}, 'truncated': 0}
+  MISSED carbon_black           (label grade C)
+  MISSED crude_oil              (label grade C)
+  ok     eur                    grade A p232 amount 3160.74 WRONG DIRECTION -1 [model]
+  ok     gbp                    grade A p232 amount 79.65 WRONG DIRECTION -1 [model]
+  ok     interest_rate          grade C p311 amount None WRONG [model]
+  ok     natural_rubber         grade A p176 amount 3963.0 right [table]
+  MISSED synthetic_rubber       (label grade C)
+  ok     usd                    grade A p232 amount 4773.65 WRONG [model]
+
+precision 8/8  recall 8/11  amount 2/8  direction 6/8  hedge 8/8

@@ -1,0 +1,32 @@
+{
+ "split": "dev",
+ "companies": [
+  "ASIANPAINT",
+  "INDIGO",
+  "APOLLOTYRE",
+  "TCS",
+  "PIDILITIND"
+ ],
+ "precision": [
+  17,
+  17
+ ],
+ "recall": [
+  17,
+  19
+ ],
+ "amount": [
+  9,
+  13
+ ],
+ "direction": [
+  14,
+  17
+ ],
+ "hedge": [
+  17,
+  17
+ ],
+ "note": "Development companies: the extractor was tuned on these, so expect lower on unseen reports.",
+ "labels": "Drafted by Claude before extraction; not yet checked by a person."
+}

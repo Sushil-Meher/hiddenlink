@@ -1,0 +1,1 @@
+{"text": "{\"exposures\": [{\"type\": \"commodity\", \"factor\": \"Coal\", \"effect_if_factor_rises\": \"hurts\", \"amount\": 3.07, \"hedged_pct\": null, \"quote\": \"Coal 23,326 1,62,59,000 Nil Nil 3.07 Nil 3.07\"}]}", "tool_calls": [], "provider": "ollama", "model": "qwen3:8b", "tokens": 1927, "stop": "stop"}

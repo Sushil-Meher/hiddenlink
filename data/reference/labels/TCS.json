@@ -1,0 +1,49 @@
+{
+ "symbol": "TCS",
+ "report": "FY2024-25",
+ "annotator": "claude-opus-5-5",
+ "checked_by_person": null,
+ "labelled_before_extraction": true,
+ "unit": "crore",
+ "labels": [
+  {
+   "type": "currency",
+   "factor": "usd",
+   "grade": "A",
+   "directions_ok": [
+    -1,
+    null
+   ],
+   "amounts_ok": [
+    2572,
+    3557,
+    985,
+    83
+   ],
+   "hedged": null,
+   "pages_ok": [
+    200,
+    272
+   ],
+   "quote": "Net financial assets 2,572 429 115 1,963",
+   "why": "Consolidated unhedged USD: assets 2,572, liabilities 3,557. A 10% stronger rupee raises profit by about Rs 83 crore across all currencies"
+  }
+ ],
+ "optional": [
+  "eur",
+  "gbp"
+ ],
+ "negatives": [
+  {
+   "type": "commodity",
+   "page": 112,
+   "quote": "The Company does not deal in commodities"
+  },
+  {
+   "type": "interest_rate",
+   "page": 200,
+   "quote": "the Group is not significantly exposed to interest rate risk"
+  }
+ ],
+ "note": "This PDF encodes several digits as Greek and Coptic symbols; quotes are given after decoding (decisions/004)."
+}

@@ -1,0 +1,20 @@
+ASIANPAINT   FAILED IndexError: list index out of range
+PIDILITIND   7 items, 9 model pages, 533s
+MRF          3 items, 9 model pages, 34s
+APOLLOTYRE   6 items, 9 model pages, 23s
+INDIGO       3 items, 9 model pages, 10s
+RELIANCE     5 items, 10 model pages, 234s
+ONGC         7 items, 10 model pages, 179s
+BPCL         4 items, 11 model pages, 797s
+BAJAJ-AUTO   2 items, 7 model pages, 10s
+BRITANNIA    4 items, 8 model pages, 12s
+SUNPHARMA    1 items, 9 model pages, 18s
+ULTRACEMCO   5 items, 9 model pages, 22s
+LT           8 items, 11 model pages, 26s
+ADANIPORTS   5 items, 8 model pages, 22s
+NTPC         4 items, 7 model pages, 31s
+HDFCBANK     2 items, 11 model pages, 21s
+ICICIBANK    2 items, 5 model pages, 12s
+SBIN         1 items, 7 model pages, 18s
+BAJFINANCE   1 items, 7 model pages, 15s
+stores: 18 companies, 50 exposures, 4782 passages

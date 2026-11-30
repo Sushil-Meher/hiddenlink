@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-11-25T19:09:45+00:00",
+  "rows": 1954,
+  "from": "2019-06-03",
+  "to": "2026-11-25",
+  "splits_seen": 10,
+  "blocking": [],
+  "review": [
+    "ADANIPORTS 2024-06-04: adjusted move -21.1%",
+    "BAJFINANCE 2020-03-23: adjusted move -23.2%"
+  ],
+  "sha256_adj": "d3a2f05c68986b5c83c05e5694df5599e1dacaee86292065c1163ceac6d71180"
+}

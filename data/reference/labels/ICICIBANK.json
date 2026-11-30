@@ -1,0 +1,24 @@
+{
+ "symbol": "ICICIBANK",
+ "report": "FY2024-25",
+ "annotator": "claude-opus-5-5",
+ "checked_by_person": null,
+ "labelled_before_extraction": true,
+ "unit": "crore",
+ "labels": [],
+ "optional": [
+  "interest_rate",
+  "precious_metals",
+  "usd"
+ ],
+ "negatives": [],
+ "note": "Foreign exchange risk including bullion is described only as managed within an overnight open position limit, with no currency or size.",
+ "changes": [
+  {
+   "on": "2026-11-27",
+   "by": "rule from person check of HDFCBANK",
+   "change": "interest_rate moved from label to optional",
+   "why": "Same kind of sentence as the HDFC Bank item the person rejected: it describes managing interest rate risk, not an effect on profit or value."
+  }
+ ]
+}

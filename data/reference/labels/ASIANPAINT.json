@@ -1,0 +1,18 @@
+{
+  "symbol": "ASIANPAINT", "report": "FY2024-25", "annotator": "claude-opus-5-5", "checked_by_person": null,
+  "labelled_before_extraction": true, "unit": "crore",
+  "labels": [
+    {"type": "currency", "factor": "usd", "grade": "A", "directions_ok": [-1], "amounts_ok": [1240.18, 968.41, 16.83], "hedged": null, "pages_ok": [255, 256, 203, 204],
+     "quote": "USD 1,240.18 1,326.30 271.77 390.67", "why": "Net USD liability; a 5% stronger dollar cuts profit after tax by Rs 16.83 crore"},
+    {"type": "currency", "factor": "eur", "grade": "A", "directions_ok": [-1], "amounts_ok": [127.7, 115.92, 4.41], "hedged": null, "pages_ok": [255, 256, 203, 204],
+     "quote": "EUR 127.70 178.25 11.78 91.36", "why": "Net EUR liability; 5% stronger euro cuts profit by Rs 4.41 crore"},
+    {"type": "interest_rate", "factor": "interest_rate", "grade": "A", "directions_ok": [-1], "amounts_ok": [4.93], "hedged": null, "pages_ok": [255, 203],
+     "quote": "profit before tax for the year ended 31st March 2025 would decrease/increase by ₹ 4.93 crores", "why": "50 bp higher rates reduce profit before tax"}
+  ],
+  "optional": ["sgd", "gbp", "jpy"],
+  "negatives": [
+    {"type": "commodity", "page": 146, "quote": "Exposure of the listed entity to commodity and commodity risks faced by the entity throughout the year: Not Applicable"},
+    {"type": "commodity", "page": 145, "quote": "Most of the significant raw materials are not commodities, per se, though some of them could be derivatives of commodities."}
+  ],
+  "note": "No commodity is named with a size or an effect. Titanium dioxide and monomers appear only as product and capex mentions, which are not exposure statements."
+}

@@ -1,0 +1,106 @@
+{
+ "symbol": "BPCL",
+ "sha256": "33c86b85decbdf21d01994b056a5bfaf55d833a1b9e30f3f6282078ba89e5f6e",
+ "pages": 235,
+ "stats": {},
+ "revenue": {
+  "amount": 500517.48,
+  "unit": "crore",
+  "crore": 500517.48,
+  "page": 191
+ },
+ "all": [
+  {
+   "symbol": "BPCL",
+   "type": "commodity",
+   "factor": "crude_oil",
+   "direction": null,
+   "amount": 16977.0,
+   "unit": "crore",
+   "amount_crore": 16977.0,
+   "hedged": 0.0966,
+   "quote": "Raw Material (Crude Oil) 16,977 3,381 0% 0% 9.66% 0% 9.66% Finished Products 25,633 3,530",
+   "page": 99,
+   "grade": "A",
+   "method": "table",
+   "status": "accept"
+  },
+  {
+   "symbol": "BPCL",
+   "type": "currency",
+   "factor": "usd",
+   "direction": null,
+   "amount": 327.42,
+   "unit": "crore",
+   "amount_crore": 327.42,
+   "hedged": null,
+   "quote": "As at March 31, 2024 Total Upto 1 year 1-3 years 3-5 years More than 5 years Other non-current financial assets 327.42 - - - - -",
+   "page": 226,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  },
+  {
+   "symbol": "BPCL",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": null,
+   "amount": 30.0,
+   "unit": "crore",
+   "amount_crore": 30.0,
+   "hedged": null,
+   "quote": "Short term borrowings 30 6,126.52 2,575.00",
+   "page": 227,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  }
+ ],
+ "items": [
+  {
+   "symbol": "BPCL",
+   "type": "commodity",
+   "factor": "crude_oil",
+   "direction": null,
+   "amount": 16977.0,
+   "unit": "crore",
+   "amount_crore": 16977.0,
+   "hedged": 0.0966,
+   "quote": "Raw Material (Crude Oil) 16,977 3,381 0% 0% 9.66% 0% 9.66% Finished Products 25,633 3,530",
+   "page": 99,
+   "grade": "A",
+   "method": "table",
+   "status": "accept"
+  },
+  {
+   "symbol": "BPCL",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": null,
+   "amount": 30.0,
+   "unit": "crore",
+   "amount_crore": 30.0,
+   "hedged": null,
+   "quote": "Short term borrowings 30 6,126.52 2,575.00",
+   "page": 227,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  },
+  {
+   "symbol": "BPCL",
+   "type": "currency",
+   "factor": "usd",
+   "direction": null,
+   "amount": 327.42,
+   "unit": "crore",
+   "amount_crore": 327.42,
+   "hedged": null,
+   "quote": "As at March 31, 2024 Total Upto 1 year 1-3 years 3-5 years More than 5 years Other non-current financial assets 327.42 - - - - -",
+   "page": 226,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  }
+ ]
+}

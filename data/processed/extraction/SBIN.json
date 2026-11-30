@@ -1,0 +1,82 @@
+{
+ "symbol": "SBIN",
+ "sha256": "a096ad285fef718364b005feff39c38c75e9da3f81c42f800eecbf189a9d9330",
+ "pages": 517,
+ "stats": {
+  "pages": 7,
+  "proposed": 22,
+  "rejected": 19,
+  "reasons": {
+   "no effect on the company": 3,
+   "quote does not mention the factor": 5,
+   "factor not recognised": 10,
+   "quote is not on the page": 1
+  },
+  "truncated": 0
+ },
+ "revenue": null,
+ "all": [
+  {
+   "symbol": "SBIN",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": -1,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "Forward-looking analysis based on future outlook of Interest Rate Risk scenarios and its probable impact on Bank's trading portfolio is carried-out as a prudent risk practice.",
+   "page": 94,
+   "grade": "C",
+   "method": "model",
+   "status": "review"
+  },
+  {
+   "symbol": "SBIN",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": -1,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "Interest Rate Risk in the Banking Book",
+   "page": 329,
+   "grade": "C",
+   "method": "model",
+   "status": "review"
+  },
+  {
+   "symbol": "SBIN",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": -1,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "Rising or falling interest rates impact the Bank depending on whether the Balance Sheet is asset sensitive or liability sensitive.",
+   "page": 344,
+   "grade": "C",
+   "method": "model",
+   "status": "review"
+  }
+ ],
+ "items": [
+  {
+   "symbol": "SBIN",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": -1,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "Rising or falling interest rates impact the Bank depending on whether the Balance Sheet is asset sensitive or liability sensitive.",
+   "page": 344,
+   "grade": "C",
+   "method": "model",
+   "status": "review"
+  }
+ ]
+}

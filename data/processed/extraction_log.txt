@@ -1,0 +1,14 @@
+MRF          3 items, 9 model pages, 176s
+APOLLOTYRE   6 items, 9 model pages, 29s
+INDIGO       3 items, 9 model pages, 15s
+RELIANCE     5 items, 10 model pages, 794s
+BAJAJ-AUTO   2 items, 7 model pages, 158s
+BRITANNIA    4 items, 8 model pages, 475s
+SUNPHARMA    1 items, 9 model pages, 530s
+ULTRACEMCO   5 items, 9 model pages, 462s
+LT           8 items, 11 model pages, 595s
+ADANIPORTS   5 items, 8 model pages, 502s
+HDFCBANK     waiting for its labels
+ICICIBANK    waiting for its labels
+BAJFINANCE   waiting for its labels
+stores: 10 companies, 31 exposures, 2323 passages

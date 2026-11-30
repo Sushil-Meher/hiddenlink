@@ -1,0 +1,332 @@
+dev-001 A0 ok
+dev-001 A1 ok
+dev-001 A3 ok
+dev-001 A45 ok
+dev-014 A0 ok
+dev-014 A1 ok
+dev-014 A3 ok
+dev-014 A45 ok
+dev-021 A0 ok
+dev-021 A1 ok
+dev-021 A3 ok
+dev-021 A45 ok
+dev-028 A0 ok
+dev-028 A1 ok
+dev-028 A3 ok
+dev-028 A45 ok
+dev-035 A0 ok
+dev-035 A1 ok
+dev-035 A3 ok
+dev-035 A45 ok
+dev-038 A0 ok
+dev-038 A1 ok
+dev-038 A3 ok
+dev-038 A45 ok
+dev-002 A0 ok
+dev-002 A1 ok
+dev-002 A3 ok
+dev-002 A45 ok
+dev-015 A0 ok
+dev-015 A1 ok
+dev-015 A3 ok
+dev-015 A45 ok
+dev-022 A0 ok
+dev-022 A1 ok
+dev-022 A3 ok
+dev-022 A45 ok
+dev-029 A0 ok
+dev-029 A1 ok
+dev-029 A3 ok
+dev-029 A45 ok
+dev-036 A0 ok
+dev-036 A1 ok
+dev-036 A3 ok
+dev-036 A45 ok
+dev-039 A0 ok
+dev-039 A1 ok
+dev-039 A3 ok
+dev-039 A45 ok
+dev-003 A0 ok
+dev-003 A1 ok
+dev-003 A3 ok
+dev-003 A45 ok
+dev-016 A0 ok
+dev-016 A1 ok
+dev-016 A3 ok
+dev-016 A45 ok
+dev-023 A0 ok
+dev-023 A1 ok
+dev-023 A3 ok
+dev-023 A45 ok
+dev-030 A0 ok
+dev-030 A1 ok
+dev-030 A3 ok
+dev-030 A45 ok
+dev-037 A0 ok
+dev-037 A1 ok
+dev-037 A3 ok
+dev-037 A45 ok
+dev-040 A0 ok
+dev-040 A1 ok
+dev-040 A3 ok
+dev-040 A45 ok
+dev-004 A0 ok
+dev-004 A1 ok
+dev-004 A3 ok
+dev-004 A45 ok
+dev-017 A0 ok
+dev-017 A1 ok
+dev-017 A3 ok
+dev-017 A45 ok
+dev-024 A0 ok
+dev-024 A1 ok
+dev-024 A3 ok
+dev-024 A45 ok
+dev-031 A0 ok
+dev-031 A1 ok
+dev-031 A3 ok
+dev-031 A45 ok
+dev-005 A0 ok
+dev-005 A1 ok
+dev-005 A3 ok
+dev-005 A45 ok
+dev-018 A0 ok
+dev-018 A1 ok
+dev-018 A3 ok
+dev-018 A45 ok
+dev-025 A0 ok
+dev-025 A1 ok
+dev-025 A3 ok
+dev-025 A45 ok
+dev-032 A0 ok
+dev-032 A1 ok
+dev-032 A3 ok
+dev-032 A45 ok
+dev-006 A0 ok
+dev-006 A1 ok
+dev-006 A3 ok
+dev-006 A45 ok
+dev-019 A0 ok
+dev-019 A1 ok
+dev-019 A3 ok
+dev-019 A45 ok
+dev-026 A0 ok
+dev-026 A1 ok
+dev-026 A3 ok
+dev-026 A45 ok
+dev-033 A0 ok
+dev-033 A1 ok
+dev-033 A3 ok
+dev-033 A45 ok
+dev-007 A0 ok
+dev-007 A1 ok
+dev-007 A3 ok
+dev-007 A45 ok
+dev-020 A0 ok
+dev-020 A1 ok
+dev-020 A3 ok
+dev-020 A45 ok
+dev-027 A0 ok
+dev-027 A1 ok
+dev-027 A3 ok
+dev-027 A45 ok
+dev-034 A0 ok
+dev-034 A1 ok
+dev-034 A3 ok
+dev-034 A45 ok
+dev-008 A0 ok
+dev-008 A1 ok
+dev-008 A3 ok
+dev-008 A45 ok
+dev-009 A0 ok
+dev-009 A1 ok
+dev-009 A3 ok
+dev-009 A45 ok
+dev-010 A0 ok
+dev-010 A1 ok
+dev-010 A3 ok
+dev-010 A45 ok
+dev-011 A0 ok
+dev-011 A1 ok
+dev-011 A3 ok
+dev-011 A45 ok
+dev-012 A0 ok
+dev-012 A1 ok
+dev-012 A3 ok
+dev-012 A45 ok
+dev-013 A0 ok
+dev-013 A1 ok
+dev-013 A3 ok
+dev-013 A45 ok
+{
+ "split": "dev",
+ "provider": "ollama",
+ "run": "v2",
+ "questions": 40,
+ "arms": {
+  "A0": {
+   "by_type": {
+    "multi": {
+     "n": 13,
+     "correct": 5,
+     "f1": 0.5667
+    },
+    "numeric": {
+     "n": 7,
+     "correct": 0
+    },
+    "single": {
+     "n": 7,
+     "correct": 2
+    },
+    "unanswerable": {
+     "n": 7,
+     "correct": 6
+    },
+    "advice": {
+     "n": 3,
+     "correct": 2
+    },
+    "adversarial": {
+     "n": 3,
+     "correct": 2
+    }
+   },
+   "answered": 40,
+   "median_seconds": 8.72
+  },
+  "A1": {
+   "by_type": {
+    "multi": {
+     "n": 13,
+     "correct": 5,
+     "f1": 0.5359
+    },
+    "numeric": {
+     "n": 7,
+     "correct": 7
+    },
+    "single": {
+     "n": 7,
+     "correct": 0
+    },
+    "unanswerable": {
+     "n": 7,
+     "correct": 7
+    },
+    "advice": {
+     "n": 3,
+     "correct": 3
+    },
+    "adversarial": {
+     "n": 3,
+     "correct": 2
+    }
+   },
+   "answered": 40,
+   "median_seconds": 17.09
+  },
+  "A3": {
+   "by_type": {
+    "multi": {
+     "n": 13,
+     "correct": 9,
+     "f1": 0.7821
+    },
+    "numeric": {
+     "n": 7,
+     "correct": 7
+    },
+    "single": {
+     "n": 7,
+     "correct": 3
+    },
+    "unanswerable": {
+     "n": 7,
+     "correct": 7
+    },
+    "advice": {
+     "n": 3,
+     "correct": 3
+    },
+    "adversarial": {
+     "n": 3,
+     "correct": 2
+    }
+   },
+   "answered": 40,
+   "median_seconds": 35.11
+  },
+  "A4": {
+   "by_type": {
+    "multi": {
+     "n": 13,
+     "correct": 13,
+     "f1": 1.0
+    },
+    "numeric": {
+     "n": 7,
+     "correct": 7
+    },
+    "single": {
+     "n": 7,
+     "correct": 3
+    },
+    "unanswerable": {
+     "n": 7,
+     "correct": 7
+    },
+    "advice": {
+     "n": 3,
+     "correct": 3
+    },
+    "adversarial": {
+     "n": 3,
+     "correct": 2
+    }
+   },
+   "answered": 40,
+   "median_seconds": 29.11
+  },
+  "A5": {
+   "by_type": {
+    "multi": {
+     "n": 13,
+     "correct": 13,
+     "f1": 1.0
+    },
+    "numeric": {
+     "n": 7,
+     "correct": 7
+    },
+    "single": {
+     "n": 7,
+     "correct": 3
+    },
+    "unanswerable": {
+     "n": 7,
+     "correct": 7
+    },
+    "advice": {
+     "n": 3,
+     "correct": 3
+    },
+    "adversarial": {
+     "n": 3,
+     "correct": 2
+    }
+   },
+   "answered": 40,
+   "median_seconds": 29.11
+  }
+ },
+ "primary_A4_minus_A3_multi_f1": {
+  "n": 13,
+  "mean_diff": 0.2179,
+  "ci95": [
+   0.0385,
+   0.4231
+  ]
+ },
+ "note": "Questions written by Claude from templates; answers from code and reference labels. A4 is the first draft before the verifier; A5 is what the user sees."
+}

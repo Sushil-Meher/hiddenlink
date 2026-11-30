@@ -1,0 +1,1 @@
+{"text": "{\"exposures\": [{\"type\": \"commodity\", \"factor\": \"Crude\", \"effect_if_factor_rises\": \"hurts\", \"amount\": null, \"hedged_pct\": null, \"quote\": \"Exposure towards the particular commodity (in  K\u00a0crore)\"}]}", "tool_calls": [], "provider": "ollama", "model": "qwen3:8b", "tokens": 2945, "stop": "stop"}

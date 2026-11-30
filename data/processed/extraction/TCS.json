@@ -1,0 +1,106 @@
+{
+ "symbol": "TCS",
+ "sha256": "62ace414871697ed4c7ef34fd235fc3c89ed6208a30afe5ff2e49b5260fd8a57",
+ "pages": 336,
+ "stats": {},
+ "revenue": {
+  "amount": 214853.0,
+  "unit": "crore",
+  "crore": 214853.0,
+  "page": 253
+ },
+ "all": [
+  {
+   "symbol": "TCS",
+   "type": "currency",
+   "factor": "usd",
+   "direction": null,
+   "amount": 2753.0,
+   "unit": "crore",
+   "amount_crore": 2753.0,
+   "hedged": null,
+   "quote": "Net financial assets 2,753 518 161 3,508",
+   "page": 200,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  },
+  {
+   "symbol": "TCS",
+   "type": "currency",
+   "factor": "eur",
+   "direction": null,
+   "amount": 518.0,
+   "unit": "crore",
+   "amount_crore": 518.0,
+   "hedged": null,
+   "quote": "Net financial assets 2,753 518 161 3,508",
+   "page": 200,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  },
+  {
+   "symbol": "TCS",
+   "type": "currency",
+   "factor": "gbp",
+   "direction": null,
+   "amount": 161.0,
+   "unit": "crore",
+   "amount_crore": 161.0,
+   "hedged": null,
+   "quote": "Net financial assets 2,753 518 161 3,508",
+   "page": 200,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  }
+ ],
+ "items": [
+  {
+   "symbol": "TCS",
+   "type": "currency",
+   "factor": "eur",
+   "direction": null,
+   "amount": 518.0,
+   "unit": "crore",
+   "amount_crore": 518.0,
+   "hedged": null,
+   "quote": "Net financial assets 2,753 518 161 3,508",
+   "page": 200,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  },
+  {
+   "symbol": "TCS",
+   "type": "currency",
+   "factor": "gbp",
+   "direction": null,
+   "amount": 161.0,
+   "unit": "crore",
+   "amount_crore": 161.0,
+   "hedged": null,
+   "quote": "Net financial assets 2,753 518 161 3,508",
+   "page": 200,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  },
+  {
+   "symbol": "TCS",
+   "type": "currency",
+   "factor": "usd",
+   "direction": null,
+   "amount": 2753.0,
+   "unit": "crore",
+   "amount_crore": 2753.0,
+   "hedged": null,
+   "quote": "Net financial assets 2,753 518 161 3,508",
+   "page": 200,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  }
+ ]
+}

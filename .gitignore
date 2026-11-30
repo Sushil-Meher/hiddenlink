@@ -1,0 +1,24 @@
+# Secrets
+.env
+
+# Environments and dependencies (rebuilt from the lock files)
+.venv/
+node_modules/
+
+# Source PDFs (690 MB, re-downloadable with scripts/fetch_reports.py)
+data/raw/
+
+# Build output and packages
+/dist/
+web/dist/
+*.egg-info/
+
+# Caches
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+
+# Local tooling and personal notes
+.claude/
+personal/

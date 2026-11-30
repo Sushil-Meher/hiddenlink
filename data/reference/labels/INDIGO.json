@@ -1,0 +1,13 @@
+{
+  "symbol": "INDIGO", "report": "FY2024-25", "annotator": "claude-opus-5-5", "checked_by_person": null,
+  "labelled_before_extraction": true, "unit": "million", "revenue": 808029, "revenue_page": 233,
+  "labels": [
+    {"type": "currency", "factor": "usd", "grade": "A", "directions_ok": [-1], "amounts_ok": [880269, 648536, 6847], "hedged": null, "pages_ok": [284, 204, 205],
+     "quote": "USD* 6,847 (6,847) 4,978 (4,978)", "why": "USD liabilities far exceed USD assets; 1% rupee depreciation costs Rs 6,847 million"},
+    {"type": "interest_rate", "factor": "interest_rate", "grade": "A", "directions_ok": [-1], "amounts_ok": [170297, 851], "hedged": null, "pages_ok": [283, 284, 203, 204],
+     "quote": "Change in interest on financial liabilities (851) 851", "why": "Variable-rate lease liabilities 170,297 against variable-rate assets 29,791"},
+    {"type": "commodity", "factor": "aviation_turbine_fuel", "grade": "B", "directions_ok": [-1], "amounts_ok": [261973], "hedged": null, "pages_ok": [233, 153, 49],
+     "quote": "Aircraft fuel expenses 261,973 239,046", "why": "Largest expense line; no commodity table and no fuel hedging figure is disclosed"}
+  ],
+  "negatives": [{"type": "customer", "page": 290, "quote": "No single external customer amounts to 10% or more of the Group's revenue."}]
+}

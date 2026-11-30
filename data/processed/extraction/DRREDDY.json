@@ -1,0 +1,46 @@
+{
+ "symbol": "DRREDDY",
+ "sha256": "146edbd29325925bf415531925d3daf87ec0686d734fd89f5f31e1657811b320",
+ "pages": 255,
+ "stats": {},
+ "revenue": {
+  "amount": 326439.0,
+  "unit": "million",
+  "crore": 32643.9,
+  "page": 175
+ },
+ "all": [
+  {
+   "symbol": "DRREDDY",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": null,
+   "amount": 7942.0,
+   "unit": "million",
+   "amount_crore": 794.2,
+   "hedged": null,
+   "quote": "Other financial liabilities 7,942 326 549 489 9,306",
+   "page": 219,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  }
+ ],
+ "items": [
+  {
+   "symbol": "DRREDDY",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": null,
+   "amount": 7942.0,
+   "unit": "million",
+   "amount_crore": 794.2,
+   "hedged": null,
+   "quote": "Other financial liabilities 7,942 326 549 489 9,306",
+   "page": 219,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  }
+ ]
+}

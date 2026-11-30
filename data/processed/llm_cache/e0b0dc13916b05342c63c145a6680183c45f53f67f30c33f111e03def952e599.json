@@ -1,0 +1,1 @@
+{"text": "{\n  \"exposures\": [\n    {\n      \"type\": \"commodity\",\n      \"factor\": \"Natural Rubber\",\n      \"effect_if_factor_rises\": \"hurts\",\n      \"amount\": null,\n      \"hedged_pct\": null,\n      \"quote\": \"Natural Rubber 5291.92 crores\"\n    }\n  ]\n}", "tool_calls": [], "provider": "ollama", "model": "qwen3:8b", "tokens": 1163, "stop": "stop"}

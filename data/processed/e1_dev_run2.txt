@@ -1,0 +1,18 @@
+
+INDIGO: revenue {'amount': 808029.0, 'unit': 'million', 'crore': 80802.90000000001, 'page': 233} stats {'pages': 9, 'proposed': 14, 'rejected': 7, 'reasons': {'quote does not mention the factor': 3, 'quote does not contain the amount': 1, 'factor not recognised': 3}, 'truncated': 0}
+  ok     aviation_turbine_fuel  grade B p233 amount 261973.0 right [cost_line]
+  EXTRA  crude_oil              grade C p39 None [model/review] average crude oil price fell by 2.9% year-over-year, touching $74.6 per bbl in Dec 2024.
+  ok     interest_rate          grade A p283 amount 170297.0 right DIRECTION None [row]
+  ok     usd                    grade A p284 amount 6847.0 right [row]
+
+APOLLOTYRE: revenue {'amount': 261234.17, 'unit': 'million', 'crore': 26123.417, 'page': 264} stats {'pages': 9, 'proposed': 25, 'rejected': 9, 'reasons': {'quote is not on the page': 4, 'quote does not mention the factor': 3, 'factor not recognised': 2}, 'truncated': 0}
+  MISSED carbon_black           (label grade C)
+  ok     crude_oil              grade C p60 amount None  [model]
+  ok     eur                    grade A p311 amount 1249.93 right DIRECTION -1 [row]
+  ok     gbp                    grade A p311 amount 33.14 right DIRECTION -1 [row]
+  ok     interest_rate          grade A p312 amount 6237.91 WRONG [row]
+  ok     natural_rubber         grade A p176 amount 3963.0 right [table]
+  ok     synthetic_rubber       grade C p54 amount None  [model]
+  ok     usd                    grade A p311 amount 1557.03 right [row]
+
+precision 10/11  recall 10/11  amount 7/8  direction 7/10  hedge 10/10

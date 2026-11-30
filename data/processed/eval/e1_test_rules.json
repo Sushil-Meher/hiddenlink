@@ -1,0 +1,36 @@
+{
+ "split": "test",
+ "companies": [
+  "BAJFINANCE",
+  "BPCL",
+  "DRREDDY",
+  "HDFCBANK",
+  "HINDALCO",
+  "ICICIBANK",
+  "INFY",
+  "TATASTEEL"
+ ],
+ "precision": [
+  13,
+  15
+ ],
+ "recall": [
+  13,
+  15
+ ],
+ "amount": [
+  9,
+  12
+ ],
+ "direction": [
+  12,
+  13
+ ],
+ "hedge": [
+  13,
+  13
+ ],
+ "note": "Locked test companies.",
+ "method": "rules only (no language model)",
+ "labels": "Drafted by Claude before extraction. The candidate checked a sample of 5 quotes (4 agreed; the disagreement was fixed and the same rule applied to a second bank)."
+}

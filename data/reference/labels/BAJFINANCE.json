@@ -1,0 +1,11 @@
+{
+  "symbol": "BAJFINANCE", "report": "FY2024-25", "annotator": "claude-opus-5-5", "checked_by_person": null,
+  "labelled_before_extraction": true, "unit": "crore",
+  "labels": [
+    {"type": "interest_rate", "factor": "interest_rate", "grade": "A", "directions_ok": [1, null], "amounts_ok": [167427.56, 92090.97, 1674.28, 920.91, 69034.02, 51937.97, 690.34, 519.38], "hedged": null, "pages_ok": [454, 311],
+     "quote": "Loans 167,427.56 1,674.28 (1,674.28)", "why": "1% higher rates add Rs 1,674.28 crore on floating loans and cost Rs 920.91 crore on borrowings: net gain"}
+  ],
+  "optional": ["usd"],
+  "negatives": [],
+  "note": "Foreign-currency borrowings (ECB) are fully hedged by policy, and no currency or amount is given in the text read."
+}

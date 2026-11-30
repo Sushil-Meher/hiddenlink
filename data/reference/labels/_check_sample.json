@@ -1,0 +1,52 @@
+[
+ {
+  "symbol": "HDFCBANK",
+  "page": 229,
+  "factor": "interest_rate",
+  "quote": "help mitigate interest rate risk in the banking book",
+  "agree": false,
+  "note": "Quote is on the page and amount/direction are correctly absent, but the paragraph describes how the risk is managed; it does not show that profit or value changes with rates. Not enough to call it an exposure.",
+  "checked_by": "me",
+  "checked_on": "2026-11-27"
+ },
+ {
+  "symbol": "BPCL",
+  "page": 227,
+  "factor": "interest_rate",
+  "quote": "Variable-rate loan instruments (87.47) 87.47",
+  "agree": true,
+  "note": "In the interest rate section; 0.25% rise; bracket is a loss so a rise hurts. Unit (crore) not separately confirmed.",
+  "checked_by": "me",
+  "checked_on": "2026-11-27"
+ },
+ {
+  "symbol": "APOLLOTYRE",
+  "page": 60,
+  "factor": "crude_oil",
+  "quote": "Rising crude oil prices increase raw material costs and may affect the profitability of the company.",
+  "agree": true,
+  "note": "Rising crude raises Apollo's raw material costs; about Apollo itself when read with the surrounding text.",
+  "checked_by": "me",
+  "checked_on": "2026-11-27"
+ },
+ {
+  "symbol": "INDIGO",
+  "page": 283,
+  "factor": "interest_rate",
+  "quote": "Change in interest on financial liabilities (851) 851",
+  "agree": true,
+  "note": "Under interest rate sensitivity, 0.50% increase column, in Rs million. 851 is the liability component only; assets offset 149, so the net effect is smaller.",
+  "checked_by": "me",
+  "checked_on": "2026-11-27"
+ },
+ {
+  "symbol": "PIDILITIND",
+  "page": 111,
+  "factor": "crude_oil",
+  "quote": "Certain key raw materials and packing materials used by the Company are derivatives of commodities such as crude oil, paper, aluminium etc.",
+  "agree": true,
+  "note": "Crude-derived raw materials can hurt margins; fair to label despite the same paragraph saying commodity exposure is Nil.",
+  "checked_by": "me",
+  "checked_on": "2026-11-27"
+ }
+]

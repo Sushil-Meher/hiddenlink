@@ -1,0 +1,35 @@
+{
+ "symbol": "TATASTEEL",
+ "report": "FY2024-25",
+ "annotator": "claude-opus-5-5",
+ "checked_by_person": null,
+ "labelled_before_extraction": true,
+ "unit": "crore",
+ "labels": [
+  {
+   "type": "commodity",
+   "factor": "coal",
+   "grade": "A",
+   "directions_ok": [
+    -1,
+    null
+   ],
+   "amounts_ok": [
+    23326,
+    2737
+   ],
+   "hedged": 0.0307,
+   "pages_ok": [
+    221
+   ],
+   "quote": "Coal 23,326 1,62,59,000 Nil Nil 3.07 Nil 3.07",
+   "why": "SEBI table: coal exposure Rs 23,326 crore, 3.07% hedged"
+  }
+ ],
+ "optional": [
+  "usd",
+  "interest_rate"
+ ],
+ "negatives": [],
+ "note": "Coke and refractory are in the same table; coke maps to the coal factor. The currency sensitivity (Rs 155.06 crore) is for all currencies together."
+}

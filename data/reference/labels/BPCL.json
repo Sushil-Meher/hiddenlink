@@ -1,0 +1,15 @@
+{
+  "symbol": "BPCL", "report": "FY2024-25", "annotator": "claude-opus-5-5", "checked_by_person": null,
+  "labelled_before_extraction": true, "unit": "crore",
+  "labels": [
+    {"type": "commodity", "factor": "crude_oil", "grade": "A", "directions_ok": [null], "amounts_ok": [16977], "hedged": 0.0966, "pages_ok": [99],
+     "quote": "Raw Material (Crude Oil) 16,977 3,381 0% 0% 9.66% 0% 9.66%", "why": "SEBI table: crude inventory, 9.66% hedged. Direction not stated: product prices largely follow crude"},
+    {"type": "currency", "factor": "usd", "grade": "A", "directions_ok": [-1, null], "amounts_ok": [1166.9], "hedged": null, "pages_ok": [227],
+     "quote": "USD (1,166.90) 1,166.90", "why": "3% movement sensitivity; which side is a rise is not labelled on the row"},
+    {"type": "interest_rate", "factor": "interest_rate", "grade": "A", "directions_ok": [-1], "amounts_ok": [32909.58, 87.47], "hedged": null, "pages_ok": [227],
+     "quote": "Variable-rate loan instruments (87.47) 87.47", "why": "25 bp rise costs Rs 87.47 crore on Rs 32,909.58 crore of variable-rate liabilities"}
+  ],
+  "optional": [],
+  "negatives": [],
+  "note": "Finished products (Rs 25,633 crore, 16.62% hedged) are in the same table but are not a factor in our list; not labelled."
+}

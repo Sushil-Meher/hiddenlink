@@ -1,0 +1,20 @@
+{
+  "symbol": "PIDILITIND", "report": "FY2024-25", "annotator": "claude-opus-5-5", "checked_by_person": null,
+  "labelled_before_extraction": true, "unit": "crore", "revenue": 13093.85, "revenue_page": 135,
+  "labels": [
+    {"type": "commodity", "factor": "crude_oil", "grade": "C", "directions_ok": [-1, null], "amounts_ok": [], "hedged": null, "pages_ok": [111],
+     "quote": "Certain key raw materials and packing materials used by the Company are derivatives of commodities such as crude oil, paper, aluminium etc.", "why": "Followed by: price fluctuation can impact margins"},
+    {"type": "commodity", "factor": "aluminium", "grade": "C", "directions_ok": [-1, null], "amounts_ok": [], "hedged": null, "pages_ok": [111],
+     "quote": "Certain key raw materials and packing materials used by the Company are derivatives of commodities such as crude oil, paper, aluminium etc.", "why": "Same sentence as crude oil"},
+    {"type": "currency", "factor": "usd", "grade": "A", "directions_ok": [-1, null], "amounts_ok": [236.18, 186.12, 1.0], "hedged": null, "pages_ok": [144],
+     "quote": "USD (2,76,36,764.97) (94,17,142.53) (236.18) (78.54)", "why": "USD payables exceed receivables; 2% stronger dollar costs Rs 1.00 crore"},
+    {"type": "interest_rate", "factor": "interest_rate", "grade": "C", "directions_ok": [-1, null], "amounts_ok": [], "hedged": null, "pages_ok": [143],
+     "quote": "The Group is mainly exposed to the interest rate risk due to its investment in mutual funds.", "why": "Investment income, not borrowing cost"}
+  ],
+  "optional": ["eur", "gbp", "jpy"],
+  "negatives": [
+    {"type": "commodity", "page": 111, "quote": "Exposure to commodity and commodity risks faced by the Company throughout the year is Nil."},
+    {"type": "customer", "page": 141, "quote": "There is no transactions with single external customer which amounts to 10% or more of the Group's revenue."}
+  ],
+  "note": "The commodity section names crude oil and aluminium as margin risks, then reports commodity exposure as Nil. Both are recorded."
+}

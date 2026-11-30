@@ -1,0 +1,23 @@
+{
+  "symbol": "APOLLOTYRE", "report": "FY2024-25", "annotator": "claude-opus-5-5", "checked_by_person": null,
+  "labelled_before_extraction": true, "unit": "million", "revenue": 261234.17, "revenue_page": 264,
+  "labels": [
+    {"type": "commodity", "factor": "natural_rubber", "grade": "A", "directions_ok": [-1, null], "amounts_ok": [3963], "hedged": 0, "pages_ok": [176, 54, 60],
+     "quote": "Natural Rubber H3,963 Crores 196,865 MT Nil Nil Nil Nil Nil", "why": "SEBI commodity table; this one amount is in crore while the accounts are in million"},
+    {"type": "commodity", "factor": "crude_oil", "grade": "C", "directions_ok": [-1], "amounts_ok": [], "hedged": null, "pages_ok": [60],
+     "quote": "Rising crude oil prices increase raw material costs and may affect the profitability of the company.", "why": "Explicit risk statement"},
+    {"type": "commodity", "factor": "synthetic_rubber", "grade": "C", "directions_ok": [-1, null], "amounts_ok": [], "hedged": null, "pages_ok": [54],
+     "quote": "This was driven by higher Natural Rubber prices, rising Crude-based materials (especially Synthetic Rubber) and a weakening of the INR against the USD.", "why": "Named as a cost driver"},
+    {"type": "commodity", "factor": "carbon_black", "grade": "C", "directions_ok": [-1, null], "amounts_ok": [], "hedged": null, "pages_ok": [54],
+     "quote": "Meanwhile, prices for Crude-based raw materials like Carbon Black, Synthetic Rubber and Fabric saw inflation.", "why": "Named as a raw material with price inflation"},
+    {"type": "currency", "factor": "usd", "grade": "A", "directions_ok": [-1, null], "amounts_ok": [1557.03, 77.85], "hedged": null, "pages_ok": [311],
+     "quote": "USD 1,557.03 77.85 (77.85) 1,976.93 98.85 (98.85)", "why": "Net exposure printed but its sign is not explained; the MD&A says a weaker rupee raised costs"},
+    {"type": "currency", "factor": "eur", "grade": "A", "directions_ok": [null], "amounts_ok": [1249.93, 62.5], "hedged": null, "pages_ok": [311],
+     "quote": "EURO 1,249.93 62.50 (62.50) 1,912.42 95.62 (95.62)", "why": "Net exposure, sign not explained"},
+    {"type": "currency", "factor": "gbp", "grade": "A", "directions_ok": [null], "amounts_ok": [33.14, 1.66], "hedged": null, "pages_ok": [311],
+     "quote": "GBP 33.14 1.66 (1.66) 44.24 2.21 (2.21)", "why": "Printed but immaterial"},
+    {"type": "interest_rate", "factor": "interest_rate", "grade": "A", "directions_ok": [-1], "amounts_ok": [4611.69, 46.12], "hedged": null, "pages_ok": [311, 312],
+     "quote": "Current borrowings 4,611.69 (46.12) 46.12 3,350.11 (33.50) 33.50", "why": "Unhedged variable-rate borrowings of subsidiaries; the parent's are fully swapped"}
+  ],
+  "negatives": []
+}

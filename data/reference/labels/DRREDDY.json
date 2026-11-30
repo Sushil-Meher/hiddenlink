@@ -1,0 +1,53 @@
+{
+ "symbol": "DRREDDY",
+ "report": "FY2024-25",
+ "annotator": "claude-opus-5-5",
+ "checked_by_person": null,
+ "labelled_before_extraction": true,
+ "unit": "million",
+ "labels": [
+  {
+   "type": "currency",
+   "factor": "usd",
+   "grade": "A",
+   "directions_ok": [
+    1,
+    null
+   ],
+   "amounts_ok": [
+    59076
+   ],
+   "hedged": null,
+   "pages_ok": [
+    219
+   ],
+   "quote": "Trade receivables 59,076 498 2,865 2,133 64,572",
+   "why": "USD trade receivables Rs 59,076 million; costs mostly in rupees"
+  },
+  {
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "grade": "A",
+   "directions_ok": [
+    -1,
+    null
+   ],
+   "amounts_ok": [
+    22800,
+    10856
+   ],
+   "hedged": null,
+   "pages_ok": [
+    219
+   ],
+   "quote": "22,800 of loans carrying a floating interest rate of 3 Months T-bill",
+   "why": "Floating-rate loans"
+  }
+ ],
+ "optional": [
+  "eur",
+  "rub"
+ ],
+ "negatives": [],
+ "note": "Russian rouble exposure is material but not a factor in our list."
+}

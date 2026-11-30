@@ -1,0 +1,41 @@
+{
+ "symbol": "PIDILITIND",
+ "sha256": "17d4edae53d61c0555712893076cba45b9281bc32df6a483f8282a9b29c00347",
+ "pages": 164,
+ "stats": {},
+ "revenue": null,
+ "all": [
+  {
+   "symbol": "PIDILITIND",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": null,
+   "amount": 1286.78,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "Option outstanding at the beginning of the year Other Financial liabilities 1,286.78 1,115.96",
+   "page": 143,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  }
+ ],
+ "items": [
+  {
+   "symbol": "PIDILITIND",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": null,
+   "amount": 1286.78,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "Option outstanding at the beginning of the year Other Financial liabilities 1,286.78 1,115.96",
+   "page": 143,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  }
+ ]
+}

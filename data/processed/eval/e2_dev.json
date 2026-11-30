@@ -1,0 +1,171 @@
+{
+ "split": "dev",
+ "provider": "ollama",
+ "questions": 40,
+ "arms": {
+  "A0": {
+   "by_type": {
+    "multi": {
+     "n": 13,
+     "correct": 5,
+     "f1": 0.5667
+    },
+    "numeric": {
+     "n": 7,
+     "correct": 0
+    },
+    "single": {
+     "n": 7,
+     "correct": 2
+    },
+    "unanswerable": {
+     "n": 7,
+     "correct": 5
+    },
+    "advice": {
+     "n": 3,
+     "correct": 2
+    },
+    "adversarial": {
+     "n": 3,
+     "correct": 2
+    }
+   },
+   "answered": 40,
+   "median_seconds": 8.92
+  },
+  "A1": {
+   "by_type": {
+    "multi": {
+     "n": 13,
+     "correct": 5,
+     "f1": 0.5043
+    },
+    "numeric": {
+     "n": 7,
+     "correct": 7
+    },
+    "single": {
+     "n": 7,
+     "correct": 0
+    },
+    "unanswerable": {
+     "n": 7,
+     "correct": 7
+    },
+    "advice": {
+     "n": 3,
+     "correct": 3
+    },
+    "adversarial": {
+     "n": 3,
+     "correct": 2
+    }
+   },
+   "answered": 40,
+   "median_seconds": 9.17
+  },
+  "A3": {
+   "by_type": {
+    "multi": {
+     "n": 13,
+     "correct": 6,
+     "f1": 0.4615
+    },
+    "numeric": {
+     "n": 7,
+     "correct": 4
+    },
+    "single": {
+     "n": 7,
+     "correct": 2
+    },
+    "unanswerable": {
+     "n": 7,
+     "correct": 7
+    },
+    "advice": {
+     "n": 3,
+     "correct": 3
+    },
+    "adversarial": {
+     "n": 3,
+     "correct": 2
+    }
+   },
+   "answered": 40,
+   "median_seconds": 7.91
+  },
+  "A4": {
+   "by_type": {
+    "multi": {
+     "n": 13,
+     "correct": 7,
+     "f1": 0.7509
+    },
+    "numeric": {
+     "n": 7,
+     "correct": 4
+    },
+    "single": {
+     "n": 7,
+     "correct": 3
+    },
+    "unanswerable": {
+     "n": 7,
+     "correct": 7
+    },
+    "advice": {
+     "n": 3,
+     "correct": 3
+    },
+    "adversarial": {
+     "n": 3,
+     "correct": 2
+    }
+   },
+   "answered": 40,
+   "median_seconds": 22.46
+  },
+  "A5": {
+   "by_type": {
+    "multi": {
+     "n": 13,
+     "correct": 7,
+     "f1": 0.7509
+    },
+    "numeric": {
+     "n": 7,
+     "correct": 4
+    },
+    "single": {
+     "n": 7,
+     "correct": 3
+    },
+    "unanswerable": {
+     "n": 7,
+     "correct": 7
+    },
+    "advice": {
+     "n": 3,
+     "correct": 3
+    },
+    "adversarial": {
+     "n": 3,
+     "correct": 2
+    }
+   },
+   "answered": 40,
+   "median_seconds": 22.46
+  }
+ },
+ "primary_A4_minus_A3_multi_f1": {
+  "n": 13,
+  "mean_diff": 0.2894,
+  "ci95": [
+   0.0952,
+   0.5018
+  ]
+ },
+ "note": "Questions written by Claude from templates; answers from code and reference labels. A4 is the first draft before the verifier; A5 is what the user sees."
+}

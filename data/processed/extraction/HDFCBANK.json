@@ -1,0 +1,56 @@
+{
+ "symbol": "HDFCBANK",
+ "sha256": "2a1879eee544526b7cecacb5380c2664f92e0d031361f5d54ffe55370c9487ea",
+ "pages": 590,
+ "stats": {},
+ "revenue": null,
+ "all": [
+  {
+   "symbol": "HDFCBANK",
+   "type": "commodity",
+   "factor": "precious_metals",
+   "direction": null,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "Gold/Silver and monitored as part of the trading portfolio within the stipulated trading",
+   "page": 587,
+   "grade": "C",
+   "method": "table",
+   "status": "review"
+  },
+  {
+   "symbol": "HDFCBANK",
+   "type": "commodity",
+   "factor": "precious_metals",
+   "direction": null,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "Silver and monitored as part of the trading portfolio within the stipulated trading risk",
+   "page": 587,
+   "grade": "C",
+   "method": "table",
+   "status": "review"
+  }
+ ],
+ "items": [
+  {
+   "symbol": "HDFCBANK",
+   "type": "commodity",
+   "factor": "precious_metals",
+   "direction": null,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "Gold/Silver and monitored as part of the trading portfolio within the stipulated trading",
+   "page": 587,
+   "grade": "C",
+   "method": "table",
+   "status": "review"
+  }
+ ]
+}

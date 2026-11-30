@@ -1,0 +1,117 @@
+{
+ "symbol": "HINDALCO",
+ "report": "FY2024-25",
+ "annotator": "claude-opus-5-5",
+ "checked_by_person": null,
+ "labelled_before_extraction": true,
+ "unit": "million",
+ "labels": [
+  {
+   "type": "commodity",
+   "factor": "aluminium",
+   "grade": "A",
+   "directions_ok": [
+    1,
+    null
+   ],
+   "amounts_ok": [
+    348135
+   ],
+   "hedged": 0.41,
+   "pages_ok": [
+    196
+   ],
+   "quote": "Aluminium Sell MT 3,48,135 13,53,322 - - 41 - 41",
+   "why": "Hindalco sells aluminium: Rs 348,135 million, 41% hedged"
+  },
+  {
+   "type": "commodity",
+   "factor": "copper",
+   "grade": "A",
+   "directions_ok": [
+    null,
+    -1,
+    1
+   ],
+   "amounts_ok": [
+    372878,
+    408079
+   ],
+   "hedged": [
+    0.22,
+    0.29
+   ],
+   "pages_ok": [
+    196
+   ],
+   "quote": "Copper Buy MT 3,72,878 4,80,817 - - 20 2 22",
+   "why": "Copper bought and sold; buy 22% hedged, sell 29%"
+  },
+  {
+   "type": "commodity",
+   "factor": "precious_metals",
+   "grade": "A",
+   "directions_ok": [
+    null
+   ],
+   "amounts_ok": [
+    12133,
+    9600,
+    95761,
+    109443
+   ],
+   "hedged": 1.0,
+   "pages_ok": [
+    196
+   ],
+   "quote": "Gold (KG) Buy KG 95,761 12,790 - 100 - - 100",
+   "why": "Silver and gold, fully hedged"
+  },
+  {
+   "type": "commodity",
+   "factor": "diesel",
+   "grade": "A",
+   "directions_ok": [
+    -1,
+    null
+   ],
+   "amounts_ok": [
+    8225
+   ],
+   "hedged": 0.27,
+   "pages_ok": [
+    196
+   ],
+   "quote": "Furnace Oil/ LSHS/LDO Buy MT 8,225 1,48,618 - - 27 - 27",
+   "why": "Furnace oil bought, 27% hedged"
+  },
+  {
+   "type": "commodity",
+   "factor": "coal",
+   "grade": "A",
+   "directions_ok": [
+    -1,
+    null
+   ],
+   "amounts_ok": [
+    2464
+   ],
+   "hedged": [
+    0.0,
+    null
+   ],
+   "pages_ok": [
+    196
+   ],
+   "quote": "Imported Coal Buy MT 2,464 2,84,999 - - - - -",
+   "why": "Imported coal bought, no hedge shown"
+  }
+ ],
+ "optional": [
+  "usd",
+  "eur",
+  "interest_rate"
+ ],
+ "negatives": [],
+ "note": "The table holds all commodities in single cells; the reader has to split them by line."
+}

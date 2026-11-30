@@ -1,0 +1,91 @@
+{
+ "symbol": "INDIGO",
+ "sha256": "ee12ba84de957fe65348e4b0a375d61428e06b1870a932ccaa4eba6cf967599b",
+ "pages": 307,
+ "stats": {},
+ "revenue": {
+  "amount": 808029.0,
+  "unit": "million",
+  "crore": 80802.90000000001,
+  "page": 233
+ },
+ "all": [
+  {
+   "symbol": "INDIGO",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": null,
+   "amount": 170297.0,
+   "unit": "million",
+   "amount_crore": 17029.7,
+   "hedged": null,
+   "quote": "Lease liabilities* 170,297 58,997",
+   "page": 283,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  },
+  {
+   "symbol": "INDIGO",
+   "type": "commodity",
+   "factor": "aviation_turbine_fuel",
+   "direction": -1,
+   "amount": 261973.0,
+   "unit": "million",
+   "amount_crore": 26197.300000000003,
+   "hedged": null,
+   "quote": "Aircraft fuel expenses 261,973 239,046",
+   "page": 153,
+   "grade": "B",
+   "method": "cost_line",
+   "status": "accept"
+  },
+  {
+   "symbol": "INDIGO",
+   "type": "commodity",
+   "factor": "aviation_turbine_fuel",
+   "direction": -1,
+   "amount": 261973.0,
+   "unit": "million",
+   "amount_crore": 26197.300000000003,
+   "hedged": null,
+   "quote": "Aircraft fuel expenses 261,973 239,046",
+   "page": 233,
+   "grade": "B",
+   "method": "cost_line",
+   "status": "accept"
+  }
+ ],
+ "items": [
+  {
+   "symbol": "INDIGO",
+   "type": "commodity",
+   "factor": "aviation_turbine_fuel",
+   "direction": -1,
+   "amount": 261973.0,
+   "unit": "million",
+   "amount_crore": 26197.300000000003,
+   "hedged": null,
+   "quote": "Aircraft fuel expenses 261,973 239,046",
+   "page": 233,
+   "grade": "B",
+   "method": "cost_line",
+   "status": "accept"
+  },
+  {
+   "symbol": "INDIGO",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": null,
+   "amount": 170297.0,
+   "unit": "million",
+   "amount_crore": 17029.7,
+   "hedged": null,
+   "quote": "Lease liabilities* 170,297 58,997",
+   "page": 283,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  }
+ ]
+}

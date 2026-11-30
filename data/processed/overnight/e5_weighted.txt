@@ -1,0 +1,93 @@
+2024-03-28 2024-04-01 -> 2024-10-03 no links
+   future_vol {'health': -0.534, 'health_without_price_risk': -0.468, 'hhi': 0.313, 'past_vol': 0.801, 'health_beyond_past_vol': 0.299, 'structure_beyond_past_vol': 0.253}
+   future_worst_fall {'health': -0.498, 'health_without_price_risk': -0.45, 'hhi': 0.304, 'past_vol': 0.699, 'health_beyond_past_vol': 0.143, 'structure_beyond_past_vol': 0.101}
+2024-09-30 2024-10-01 -> 2025-04-02 no links
+   future_vol {'health': -0.722, 'health_without_price_risk': -0.666, 'hhi': 0.53, 'past_vol': 0.841, 'health_beyond_past_vol': -0.167, 'structure_beyond_past_vol': -0.184}
+   future_worst_fall {'health': -0.114, 'health_without_price_risk': -0.107, 'hhi': 0.134, 'past_vol': 0.112, 'health_beyond_past_vol': -0.041, 'structure_beyond_past_vol': -0.039}
+2025-03-28 2025-04-01 -> 2025-10-01 no links
+   future_vol {'health': -0.619, 'health_without_price_risk': -0.572, 'hhi': 0.467, 'past_vol': 0.731, 'health_beyond_past_vol': -0.078, 'structure_beyond_past_vol': -0.075}
+   future_worst_fall {'health': -0.425, 'health_without_price_risk': -0.391, 'hhi': 0.335, 'past_vol': 0.47, 'health_beyond_past_vol': -0.09, 'structure_beyond_past_vol': -0.077}
+2025-09-30 2025-10-01 -> 2026-04-08 links
+   future_vol {'health': -0.448, 'health_without_price_risk': -0.395, 'hhi': 0.459, 'past_vol': 0.66, 'health_beyond_past_vol': -0.059, 'structure_beyond_past_vol': -0.096}
+   future_worst_fall {'health': -0.015, 'health_without_price_risk': -0.025, 'hhi': 0.184, 'past_vol': 0.034, 'health_beyond_past_vol': 0.009, 'structure_beyond_past_vol': -0.009}
+2026-03-31 2026-04-02 -> 2026-10-05 links
+   future_vol {'health': -0.334, 'health_without_price_risk': -0.26, 'hhi': 0.549, 'past_vol': 0.454, 'health_beyond_past_vol': -0.079, 'structure_beyond_past_vol': -0.048}
+   future_worst_fall {'health': -0.183, 'health_without_price_risk': -0.15, 'hhi': 0.375, 'past_vol': 0.063, 'health_beyond_past_vol': -0.183, 'structure_beyond_past_vol': -0.136}
+2026-05-15 2026-05-18 -> 2026-11-17 links
+   future_vol {'health': -0.371, 'health_without_price_risk': -0.293, 'hhi': 0.598, 'past_vol': 0.495, 'health_beyond_past_vol': -0.099, 'structure_beyond_past_vol': -0.066}
+   future_worst_fall {'health': -0.28, 'health_without_price_risk': -0.232, 'hhi': 0.37, 'past_vol': 0.186, 'health_beyond_past_vol': -0.213, 'structure_beyond_past_vol': -0.165}
+stability {'as_of': '2025-09-30', 'spearman': 0.9895, 'target': 0.9}
+{
+ "future_vol": {
+  "health": [
+   -0.534,
+   -0.722,
+   -0.619,
+   -0.448,
+   -0.334,
+   -0.371
+  ],
+  "health_without_price_risk": [
+   -0.468,
+   -0.666,
+   -0.572,
+   -0.395,
+   -0.26,
+   -0.293
+  ],
+  "hhi": [
+   0.313,
+   0.53,
+   0.467,
+   0.459,
+   0.549,
+   0.598
+  ],
+  "past_vol": [
+   0.801,
+   0.841,
+   0.731,
+   0.66,
+   0.454,
+   0.495
+  ],
+  "health_better_than_hhi_dates": 3,
+  "health_better_than_past_vol_dates": 0
+ },
+ "future_worst_fall": {
+  "health": [
+   -0.498,
+   -0.114,
+   -0.425,
+   -0.015,
+   -0.183,
+   -0.28
+  ],
+  "health_without_price_risk": [
+   -0.45,
+   -0.107,
+   -0.391,
+   -0.025,
+   -0.15,
+   -0.232
+  ],
+  "hhi": [
+   0.304,
+   0.134,
+   0.335,
+   0.184,
+   0.375,
+   0.37
+  ],
+  "past_vol": [
+   0.699,
+   0.112,
+   0.47,
+   0.034,
+   0.063,
+   0.186
+  ],
+  "health_better_than_hhi_dates": 2,
+  "health_better_than_past_vol_dates": 3
+ }
+}

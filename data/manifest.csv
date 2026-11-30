@@ -1,0 +1,31 @@
+symbol,file,status,problem,pages,mb,found,sha256,checked_at
+ASIANPAINT,ASIANPAINT.pdf,ok,,282,51.5,commodity:5 commodity_text:4 currency:8 interest_rate:7 customer:0 group:8,471b651edb68fdb43fc052a871cac50a05482249ddbc701d4393e637e14c458b,2026-11-26T20:11:02
+PIDILITIND,PIDILITIND.pdf,ok,,164,4.8,commodity:1 commodity_text:4 currency:8 interest_rate:6 customer:2 group:8,17d4edae53d61c0555712893076cba45b9281bc32df6a483f8282a9b29c00347,2026-11-26T20:11:27
+MRF,MRF.pdf,ok,,204,6.4,commodity:1 commodity_text:4 currency:8 interest_rate:8 customer:3 group:8,b105d8182df98553a9053c2bbb5c72c695089ac21b49705c7ea78080412a7738,2026-11-26T20:11:39
+APOLLOTYRE,APOLLOTYRE.pdf,ok,,336,12.3,commodity:8 commodity_text:7 currency:8 interest_rate:8 customer:1 group:8,3535644bce5312047ed0e82d694e93645cdac8069946561b5bf5775e2f69a1ac,2026-11-26T20:11:46
+INDIGO,INDIGO.pdf,ok,,307,7.3,commodity:1 commodity_text:2 currency:8 interest_rate:8 customer:1 group:8,ee12ba84de957fe65348e4b0a375d61428e06b1870a932ccaa4eba6cf967599b,2026-11-26T20:12:00
+RELIANCE,RELIANCE.pdf,ok,,147,11.8,commodity:8 commodity_text:8 currency:8 interest_rate:8 customer:0 group:7,bc18c9a8579a5baf35b11fc089baec489c962e08a6d812824f8a88859b4747a2,2026-11-26T20:12:12
+ONGC,ONGC.pdf,ok,,684,6.5,commodity:4 commodity_text:8 currency:8 interest_rate:8 customer:4 group:8,a7cc5827a0a57d3c4de7e8019ba9567fa2dab88c5d8546e311b3bcddecbf3979,2026-11-26T20:12:27
+BPCL,BPCL.pdf,ok,,235,20.7,commodity:7 commodity_text:6 currency:8 interest_rate:8 customer:1 group:8,33c86b85decbdf21d01994b056a5bfaf55d833a1b9e30f3f6282078ba89e5f6e,2026-11-26T20:12:57
+TATASTEEL,TATASTEEL.pdf,missing,,,,,,2026-11-26T20:13:15
+HINDALCO,HINDALCO.pdf,missing,,,,,,2026-11-26T20:13:15
+MARUTI,MARUTI.pdf,missing,,,,,,2026-11-26T20:13:15
+BAJAJ-AUTO,BAJAJ-AUTO.pdf,ok,,300,16.7,commodity:1 commodity_text:0 currency:8 interest_rate:8 customer:0 group:8,4debb786700237a601a7358363cdcdf00519f8c45e818461af59b3c69819d70d,2026-11-26T20:13:15
+M&M,M&M.pdf,missing,,,,,,2026-11-26T20:13:21
+HINDUNILVR,HINDUNILVR.pdf,missing,,,,,,2026-11-26T20:13:21
+ITC,ITC.pdf,missing,,,,,,2026-11-26T20:13:21
+NESTLEIND,NESTLEIND.pdf,missing,,,,,,2026-11-26T20:13:21
+BRITANNIA,BRITANNIA.pdf,ok,,170,19.0,commodity:1 commodity_text:3 currency:8 interest_rate:4 customer:1 group:8,7beb4f068f51ee4e4efca4b6146355faa8ad66eef49973a920f2649e387a5f80,2026-11-26T20:13:21
+TCS,TCS.pdf,missing,,,,,,2026-11-26T20:13:29
+INFY,INFY.pdf,missing,,,,,,2026-11-26T20:13:29
+SUNPHARMA,SUNPHARMA.pdf,ok,,326,15.3,commodity:3 commodity_text:4 currency:8 interest_rate:8 customer:1 group:8,7cf1d4f4697c0d5fcade96cb612e1783bf886b585a6aff97efed59ab625a3eeb,2026-11-26T20:13:29
+DRREDDY,DRREDDY.pdf,missing,,,,,,2026-11-26T20:13:40
+ULTRACEMCO,ULTRACEMCO.pdf,ok,,530,19.6,commodity:8 commodity_text:8 currency:8 interest_rate:8 customer:0 group:8,5a69a92e6cdd1c2be57f02549c5772218f922e58f3345a6a55749e146719f9f6,2026-11-26T20:13:40
+LT,LT.pdf,ok,,738,21.0,commodity:4 commodity_text:8 currency:8 interest_rate:8 customer:4 group:8,7db5b698f798ab63a4abebc2dbd8b1f107d64168b9d290259639e5540f38aa65,2026-11-26T20:14:00
+ADANIPORTS,ADANIPORTS.pdf,ok,,673,17.3,commodity:1 commodity_text:2 currency:8 interest_rate:8 customer:3 group:8,2ec4e75290acf3845677ab4a2efd64869d5c9ea5c472a3f0421d9d1611527262,2026-11-26T20:14:24
+NTPC,NTPC.pdf,ok,,373,34.2,commodity:1 commodity_text:1 currency:8 interest_rate:8 customer:3 group:8,28f32ae3803bc5aec87b49176df1e056d0cc9cf2c2a8d78f9144bc72c1b7cbbd,2026-11-26T20:14:53
+COALINDIA,COALINDIA.pdf,missing,,,,,,2026-11-26T20:15:19
+HDFCBANK,HDFCBANK.pdf,ok,,590,9.4,commodity:2 commodity_text:4 currency:8 interest_rate:8 customer:0 group:8,2a1879eee544526b7cecacb5380c2664f92e0d031361f5d54ffe55370c9487ea,2026-11-26T20:15:19
+ICICIBANK,ICICIBANK.pdf,ok,,341,16.1,commodity:1 commodity_text:0 currency:8 interest_rate:8 customer:2 group:8,5694093de1bf733f104c46db909ad8a8828af97dab9a1da201e844235ae043ec,2026-11-26T20:15:45
+SBIN,SBIN.pdf,ok,,517,16.0,commodity:0 commodity_text:1 currency:8 interest_rate:8 customer:2 group:4,a096ad285fef718364b005feff39c38c75e9da3f81c42f800eecbf189a9d9330,2026-11-26T20:16:03
+BAJFINANCE,BAJFINANCE.pdf,ok,,474,9.1,commodity:1 commodity_text:1 currency:8 interest_rate:8 customer:0 group:8,fc17d731a356602307beaf2195f031f288876f81d85af6bfc1c4799334e38085,2026-11-26T20:16:25

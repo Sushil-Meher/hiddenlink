@@ -1,0 +1,39 @@
+
+BAJFINANCE: revenue {'amount': 69683.51, 'unit': 'crore', 'crore': 69683.51, 'page': 370} stats {}
+  ok     interest_rate          grade A p454 amount 92090.97 right [row]
+
+BPCL: revenue {'amount': 500517.48, 'unit': 'crore', 'crore': 500517.48, 'page': 191} stats {}
+  ok     crude_oil              grade A p99 amount 16977.0 right [table]
+  ok     interest_rate          grade A p227 amount 30.0 WRONG DIRECTION None [row]
+  ok     usd                    grade A p226 amount 327.42 WRONG [row]
+
+DRREDDY: revenue {'amount': 326439.0, 'unit': 'million', 'crore': 32643.9, 'page': 175} stats {}
+  ok     interest_rate          grade A p219 amount 7942.0 WRONG [row]
+  MISSED usd                    (label grade A)
+
+HDFCBANK: revenue None stats {}
+  ok     precious_metals        grade C p587 amount None  [table]
+
+HINDALCO: revenue None stats {}
+  ok     aluminium              grade A p196 amount 348135.0 right [table]
+  ok     coal                   grade A p196 amount 2464.0 right [table]
+  ok     copper                 grade A p196 amount 372878.0 right [table]
+  MISSED diesel                 (label grade A)
+  (opt)  eur                    found; optional, not scored
+  EXTRA  gbp                    grade A p300 1558.0 [row/accept] Trade receivables 5,444 525 1,558 23 3,766 - 1,070 - 584 1
+  EXTRA  jpy                    grade A p300 23.0 [row/accept] Trade receivables 5,444 525 1,558 23 3,766 - 1,070 - 584 1
+  ok     precious_metals        grade A p196 amount 12133.0 right [table]
+  (opt)  usd                    found; optional, not scored
+
+ICICIBANK: revenue None stats {}
+
+INFY: revenue {'amount': 162990.0, 'unit': 'crore', 'crore': 162990.0, 'page': 276} stats {}
+  ok     eur                    grade A p304 amount 11791.0 right [row]
+  (opt)  gbp                    found; optional, not scored
+  ok     usd                    grade A p304 amount 26821.0 right [row]
+
+TATASTEEL: revenue {'amount': 132516.66, 'unit': 'crore', 'crore': 132516.66, 'page': 281} stats {}
+  ok     coal                   grade A p221 amount 23326.0 right [table]
+  (opt)  interest_rate          found; optional, not scored
+
+precision 13/15  recall 13/15  amount 9/12  direction 12/13  hedge 13/13

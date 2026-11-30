@@ -1,0 +1,46 @@
+{
+ "symbol": "BAJFINANCE",
+ "sha256": "fc17d731a356602307beaf2195f031f288876f81d85af6bfc1c4799334e38085",
+ "pages": 474,
+ "stats": {},
+ "revenue": {
+  "amount": 69683.51,
+  "unit": "crore",
+  "crore": 69683.51,
+  "page": 370
+ },
+ "all": [
+  {
+   "symbol": "BAJFINANCE",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": null,
+   "amount": 92090.97,
+   "unit": "crore",
+   "amount_crore": 92090.97,
+   "hedged": null,
+   "quote": "Borrowings (other than debt securities) 92,090.97 (920.91) 920.91",
+   "page": 454,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  }
+ ],
+ "items": [
+  {
+   "symbol": "BAJFINANCE",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": null,
+   "amount": 92090.97,
+   "unit": "crore",
+   "amount_crore": 92090.97,
+   "hedged": null,
+   "quote": "Borrowings (other than debt securities) 92,090.97 (920.91) 920.91",
+   "page": 454,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  }
+ ]
+}

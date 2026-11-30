@@ -1,0 +1,91 @@
+{
+ "symbol": "TATASTEEL",
+ "sha256": "40fe520d35a1b277e3d20eaf1c10ecc5115425f3f678145efcc7c62c28a93dfa",
+ "pages": 550,
+ "stats": {},
+ "revenue": {
+  "amount": 132516.66,
+  "unit": "crore",
+  "crore": 132516.66,
+  "page": 281
+ },
+ "all": [
+  {
+   "symbol": "TATASTEEL",
+   "type": "commodity",
+   "factor": "coal",
+   "direction": null,
+   "amount": 23326.0,
+   "unit": "crore",
+   "amount_crore": 23326.0,
+   "hedged": 0.030699999999999998,
+   "quote": "Coal 23,326 1,62,59,000 Nil Nil 3.07 Nil 3.07 Coke and Charcoal 2,737 10,02,000 Nil Nil",
+   "page": 221,
+   "grade": "A",
+   "method": "table",
+   "status": "accept"
+  },
+  {
+   "symbol": "TATASTEEL",
+   "type": "commodity",
+   "factor": "coal",
+   "direction": null,
+   "amount": 2737.0,
+   "unit": "crore",
+   "amount_crore": 2737.0,
+   "hedged": 0.0,
+   "quote": "Coke and Charcoal 2,737 10,02,000 Nil Nil Nil Nil Nil Refractory 1,747 1,82,135 Nil Nil",
+   "page": 221,
+   "grade": "A",
+   "method": "table",
+   "status": "accept"
+  },
+  {
+   "symbol": "TATASTEEL",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": null,
+   "amount": 10528.64,
+   "unit": "crore",
+   "amount_crore": 10528.64,
+   "hedged": null,
+   "quote": "Other financial liabilities 10,528.64 10,802.10 9,381.95 1,005.22 414.93",
+   "page": 379,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  }
+ ],
+ "items": [
+  {
+   "symbol": "TATASTEEL",
+   "type": "commodity",
+   "factor": "coal",
+   "direction": null,
+   "amount": 23326.0,
+   "unit": "crore",
+   "amount_crore": 23326.0,
+   "hedged": 0.030699999999999998,
+   "quote": "Coal 23,326 1,62,59,000 Nil Nil 3.07 Nil 3.07 Coke and Charcoal 2,737 10,02,000 Nil Nil",
+   "page": 221,
+   "grade": "A",
+   "method": "table",
+   "status": "accept"
+  },
+  {
+   "symbol": "TATASTEEL",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": null,
+   "amount": 10528.64,
+   "unit": "crore",
+   "amount_crore": 10528.64,
+   "hedged": null,
+   "quote": "Other financial liabilities 10,528.64 10,802.10 9,381.95 1,005.22 414.93",
+   "page": 379,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  }
+ ]
+}

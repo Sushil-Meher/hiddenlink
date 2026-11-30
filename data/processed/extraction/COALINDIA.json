@@ -1,0 +1,101 @@
+{
+ "symbol": "COALINDIA",
+ "sha256": "0f896912be8f756b9836599c27ba48a082045290cb8390da6669e69f19f44600",
+ "pages": 295,
+ "stats": {
+  "pages": 7,
+  "proposed": 16,
+  "rejected": 13,
+  "reasons": {
+   "no effect on the company": 5,
+   "quote is not on the page": 3,
+   "quote does not mention the factor": 5
+  },
+  "truncated": 0
+ },
+ "revenue": {
+  "amount": 143368.92,
+  "unit": "crore",
+  "crore": 143368.92,
+  "page": 235
+ },
+ "all": [
+  {
+   "symbol": "COALINDIA",
+   "type": "commodity",
+   "factor": "coal",
+   "direction": -1,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "Coal Quality: Indigenous coal is characterized by high ash content, impacting quality.",
+   "page": 186,
+   "grade": "C",
+   "method": "model",
+   "status": "review"
+  },
+  {
+   "symbol": "COALINDIA",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": -1,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "The Company's main interest rate risk arises from bank deposits with change in interest rate, exposes the Company to cash flow interest rate risk.",
+   "page": 225,
+   "grade": "C",
+   "method": "model",
+   "status": "review"
+  },
+  {
+   "symbol": "COALINDIA",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": -1,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "The Group's main interest rate risk arises from bank deposits with change in interest rate exposes the Group to cash flow interest rate risk.",
+   "page": 269,
+   "grade": "C",
+   "method": "model",
+   "status": "review"
+  }
+ ],
+ "items": [
+  {
+   "symbol": "COALINDIA",
+   "type": "commodity",
+   "factor": "coal",
+   "direction": -1,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "Coal Quality: Indigenous coal is characterized by high ash content, impacting quality.",
+   "page": 186,
+   "grade": "C",
+   "method": "model",
+   "status": "review"
+  },
+  {
+   "symbol": "COALINDIA",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": -1,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "The Group's main interest rate risk arises from bank deposits with change in interest rate exposes the Group to cash flow interest rate risk.",
+   "page": 269,
+   "grade": "C",
+   "method": "model",
+   "status": "review"
+  }
+ ]
+}

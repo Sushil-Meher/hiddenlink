@@ -1,0 +1,262 @@
+{
+  "_note": "parent = domain rule made by us (e.g. jet fuel follows crude). Links through a parent are shown as 'derived by rule', never as disclosed by the company.",
+  "crude_oil": {
+    "type": "commodity",
+    "label": "Crude oil",
+    "aliases": [
+      "crude oil",
+      "crude",
+      "brent",
+      "petroleum"
+    ]
+  },
+  "aviation_turbine_fuel": {
+    "type": "commodity",
+    "label": "Aviation turbine fuel",
+    "aliases": [
+      "aviation turbine fuel",
+      "atf",
+      "aircraft fuel",
+      "jet fuel"
+    ],
+    "parent": "crude_oil"
+  },
+  "diesel": {
+    "type": "commodity",
+    "label": "Diesel and furnace oil",
+    "aliases": [
+      "high speed diesel",
+      "diesel",
+      "furnace oil"
+    ],
+    "parent": "crude_oil"
+  },
+  "monomers": {
+    "type": "commodity",
+    "label": "Monomers and VAM",
+    "aliases": [
+      "monomer",
+      "monomers",
+      "vinyl acetate monomer",
+      "vam",
+      "crude derivatives"
+    ],
+    "parent": "crude_oil"
+  },
+  "polymers": {
+    "type": "commodity",
+    "label": "Plastics and packaging polymers",
+    "aliases": [
+      "polymer",
+      "polymers",
+      "polyethylene",
+      "polypropylene",
+      "hdpe",
+      "plastic",
+      "laminates"
+    ],
+    "parent": "crude_oil"
+  },
+  "synthetic_rubber": {
+    "type": "commodity",
+    "label": "Synthetic rubber",
+    "aliases": [
+      "synthetic rubber",
+      "styrene butadiene",
+      "poly butadiene",
+      "polybutadiene",
+      "butyl"
+    ],
+    "parent": "crude_oil"
+  },
+  "carbon_black": {
+    "type": "commodity",
+    "label": "Carbon black",
+    "aliases": [
+      "carbon black"
+    ],
+    "parent": "crude_oil"
+  },
+  "natural_rubber": {
+    "type": "commodity",
+    "label": "Natural rubber",
+    "aliases": [
+      "natural rubber"
+    ]
+  },
+  "titanium_dioxide": {
+    "type": "commodity",
+    "label": "Titanium dioxide",
+    "aliases": [
+      "titanium dioxide",
+      "tio2",
+      "rutile"
+    ]
+  },
+  "natural_gas": {
+    "type": "commodity",
+    "label": "Natural gas",
+    "aliases": [
+      "natural gas",
+      "lng",
+      "rlng"
+    ]
+  },
+  "coal": {
+    "type": "commodity",
+    "label": "Coal and coke",
+    "aliases": [
+      "coal",
+      "coking coal",
+      "pet coke",
+      "petcoke",
+      "coke"
+    ]
+  },
+  "steel": {
+    "type": "commodity",
+    "label": "Steel",
+    "aliases": [
+      "steel",
+      "iron ore",
+      "pig iron"
+    ]
+  },
+  "aluminium": {
+    "type": "commodity",
+    "label": "Aluminium",
+    "aliases": [
+      "aluminium",
+      "aluminum",
+      "alumina"
+    ]
+  },
+  "copper": {
+    "type": "commodity",
+    "label": "Copper",
+    "aliases": [
+      "copper"
+    ]
+  },
+  "precious_metals": {
+    "type": "commodity",
+    "label": "Precious metals",
+    "aliases": [
+      "platinum",
+      "palladium",
+      "rhodium",
+      "gold",
+      "silver"
+    ]
+  },
+  "palm_oil": {
+    "type": "commodity",
+    "label": "Palm oil",
+    "aliases": [
+      "palm oil",
+      "palm",
+      "pfad",
+      "palm kernel"
+    ]
+  },
+  "wheat": {
+    "type": "commodity",
+    "label": "Wheat and flour",
+    "aliases": [
+      "wheat",
+      "flour",
+      "maida"
+    ]
+  },
+  "sugar": {
+    "type": "commodity",
+    "label": "Sugar",
+    "aliases": [
+      "sugar"
+    ]
+  },
+  "milk": {
+    "type": "commodity",
+    "label": "Milk",
+    "aliases": [
+      "milk",
+      "dairy"
+    ]
+  },
+  "coffee_cocoa": {
+    "type": "commodity",
+    "label": "Coffee and cocoa",
+    "aliases": [
+      "coffee",
+      "cocoa"
+    ]
+  },
+  "tea": {
+    "type": "commodity",
+    "label": "Tea",
+    "aliases": [
+      "tea"
+    ]
+  },
+  "usd": {
+    "type": "currency",
+    "label": "US dollar",
+    "aliases": [
+      "usd",
+      "us dollar",
+      "us dollars",
+      "u.s. dollar",
+      "u.s. dollars",
+      "us$",
+      "united states dollar",
+      "united states dollars"
+    ]
+  },
+  "eur": {
+    "type": "currency",
+    "label": "Euro",
+    "aliases": [
+      "eur",
+      "euro",
+      "euros"
+    ]
+  },
+  "gbp": {
+    "type": "currency",
+    "label": "Pound sterling",
+    "aliases": [
+      "gbp",
+      "pound sterling",
+      "british pound"
+    ]
+  },
+  "jpy": {
+    "type": "currency",
+    "label": "Japanese yen",
+    "aliases": [
+      "jpy",
+      "japanese yen",
+      "yen"
+    ]
+  },
+  "interest_rate": {
+    "type": "interest_rate",
+    "label": "Interest rate",
+    "aliases": [
+      "interest rate",
+      "interest rates",
+      "floating rate",
+      "variable rate",
+      "basis points",
+      "bps"
+    ]
+  },
+  "major_customer": {
+    "type": "customer",
+    "label": "One large customer",
+    "aliases": [
+      "customer",
+      "customers"
+    ]
+  }
+}

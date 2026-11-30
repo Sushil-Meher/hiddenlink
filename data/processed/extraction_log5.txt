@@ -1,0 +1,14 @@
+ASIANPAINT   5 items, 9 model pages, 34s
+PIDILITIND   7 items, 9 model pages, 11s
+MRF          3 items, 9 model pages, 6s
+APOLLOTYRE   6 items, 9 model pages, 17s
+INDIGO       3 items, 9 model pages, 9s
+RELIANCE     5 items, 10 model pages, 289s
+ONGC         7 items, 10 model pages, 171s
+BPCL         4 items, 11 model pages, 31s
+TATASTEEL    6 items, 10 model pages, 416s
+HINDALCO     FAILED LLMUnavailable: The local model (Ollama) is not reachable
+MARUTI       4 items, 6 model pages, 1059s
+BAJAJ-AUTO   2 items, 7 model pages, 15s
+M&M          4 items, 9 model pages, 346s
+HINDUNILVR   6 items, 7 model pages, 554s

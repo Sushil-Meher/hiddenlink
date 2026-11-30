@@ -1,0 +1,600 @@
+{"id": "test-001", "type": "multi", "arm": "A0", "f1": 0.6667, "correct": false, "seconds": 14.19}
+{"id": "test-001", "type": "multi", "arm": "A1", "f1": 0.6667, "correct": false, "seconds": 45.82}
+{"id": "test-001", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 6.73}
+{"id": "test-001", "type": "multi", "arm": "A4", "f1": 0.6667, "correct": false, "seconds": 33.44}
+{"id": "test-001", "type": "multi", "arm": "A5", "f1": 0.6667, "correct": false, "seconds": 33.44}
+{"id": "test-002", "type": "multi", "arm": "A0", "f1": 0.4444, "correct": false, "seconds": 10.16}
+{"id": "test-002", "type": "multi", "arm": "A1", "f1": 0.0, "correct": false, "seconds": 28.59}
+{"id": "test-002", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 26.22}
+{"id": "test-002", "type": "multi", "arm": "A4", "f1": 0.0, "correct": false, "seconds": 25.12}
+{"id": "test-002", "type": "multi", "arm": "A5", "f1": 0.0, "correct": false, "seconds": 25.12}
+{"id": "test-003", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 8.53}
+{"id": "test-003", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 39.26}
+{"id": "test-003", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 34.35}
+{"id": "test-003", "type": "multi", "arm": "A4", "f1": 0.6667, "correct": false, "seconds": 35.96}
+{"id": "test-003", "type": "multi", "arm": "A5", "f1": 0.6667, "correct": false, "seconds": 35.96}
+{"id": "test-004", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 8.74}
+{"id": "test-004", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 37.48}
+{"id": "test-004", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 32.06}
+{"id": "test-004", "type": "multi", "arm": "A4", "f1": 0.0, "correct": false, "seconds": 21.56}
+{"id": "test-004", "type": "multi", "arm": "A5", "f1": 0.0, "correct": false, "seconds": 21.56}
+{"id": "test-005", "type": "multi", "arm": "A0", "f1": 0.6667, "correct": false, "seconds": 5.78}
+{"id": "test-005", "type": "multi", "arm": "A1", "f1": 0.0, "correct": false, "seconds": 7.04}
+{"id": "test-005", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 42.85}
+{"id": "test-005", "type": "multi", "arm": "A4", "f1": 0.6667, "correct": false, "seconds": 25.01}
+{"id": "test-005", "type": "multi", "arm": "A5", "f1": 0.6667, "correct": false, "seconds": 25.01}
+{"id": "test-006", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 6.93}
+{"id": "test-006", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 43.79}
+{"id": "test-006", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 35.79}
+{"id": "test-006", "type": "multi", "arm": "A4", "f1": 0.5, "correct": false, "seconds": 26.74}
+{"id": "test-006", "type": "multi", "arm": "A5", "f1": 0.5, "correct": false, "seconds": 26.74}
+{"id": "test-007", "type": "multi", "arm": "A0", "f1": 0.8, "correct": false, "seconds": 8.15}
+{"id": "test-007", "type": "multi", "arm": "A1", "f1": 0.8, "correct": false, "seconds": 46.52}
+{"id": "test-007", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 23.36}
+{"id": "test-007", "type": "multi", "arm": "A4", "f1": 0.0, "correct": false, "seconds": 21.49}
+{"id": "test-007", "type": "multi", "arm": "A5", "f1": 0.0, "correct": false, "seconds": 21.49}
+{"id": "test-008", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 7.57}
+{"id": "test-008", "type": "multi", "arm": "A1", "f1": 0.0, "correct": false, "seconds": 39.2}
+{"id": "test-008", "type": "multi", "arm": "A3", "f1": 0.6667, "correct": false, "seconds": 35.55}
+{"id": "test-008", "type": "multi", "arm": "A4", "f1": 0.6667, "correct": false, "seconds": 25.42}
+{"id": "test-008", "type": "multi", "arm": "A5", "f1": 0.6667, "correct": false, "seconds": 25.42}
+{"id": "test-009", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 9.39}
+{"id": "test-009", "type": "multi", "arm": "A1", "f1": 0.8, "correct": false, "seconds": 36.79}
+{"id": "test-009", "type": "multi", "arm": "A3", "f1": 0.8, "correct": false, "seconds": 32.23}
+{"id": "test-009", "type": "multi", "arm": "A4", "f1": 0.8, "correct": false, "seconds": 41.58}
+{"id": "test-009", "type": "multi", "arm": "A5", "f1": 0.8, "correct": false, "seconds": 41.58}
+{"id": "test-010", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 8.76}
+{"id": "test-010", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 38.34}
+{"id": "test-010", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 33.15}
+{"id": "test-010", "type": "multi", "arm": "A4", "f1": 0.8, "correct": false, "seconds": 30.35}
+{"id": "test-010", "type": "multi", "arm": "A5", "f1": 0.8, "correct": false, "seconds": 30.35}
+{"id": "test-011", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 10.05}
+{"id": "test-011", "type": "multi", "arm": "A1", "f1": 0.0, "correct": false, "seconds": 4.93}
+{"id": "test-011", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 7.19}
+{"id": "test-011", "type": "multi", "arm": "A4", "f1": 0.0, "correct": false, "seconds": 21.46}
+{"id": "test-011", "type": "multi", "arm": "A5", "f1": 0.0, "correct": false, "seconds": 21.46}
+{"id": "test-012", "type": "multi", "arm": "A0", "f1": 0.6667, "correct": false, "seconds": 9.15}
+{"id": "test-012", "type": "multi", "arm": "A1", "f1": 0.0, "correct": false, "seconds": 51.69}
+{"id": "test-012", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 49.67}
+{"id": "test-012", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 39.97}
+{"id": "test-012", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 39.97}
+{"id": "test-013", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 9.77}
+{"id": "test-013", "type": "multi", "arm": "A1", "f1": 0.0, "correct": false, "seconds": 47.2}
+{"id": "test-013", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 47.37}
+{"id": "test-013", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 33.96}
+{"id": "test-013", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 33.96}
+{"id": "test-014", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 7.88}
+{"id": "test-014", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 38.54}
+{"id": "test-014", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 6.7}
+{"id": "test-014", "type": "multi", "arm": "A4", "f1": 0.6667, "correct": false, "seconds": 18.86}
+{"id": "test-014", "type": "multi", "arm": "A5", "f1": 0.6667, "correct": false, "seconds": 18.86}
+{"id": "test-015", "type": "multi", "arm": "A0", "f1": 0.8, "correct": false, "seconds": 8.72}
+{"id": "test-015", "type": "multi", "arm": "A1", "f1": 0.0, "correct": false, "seconds": 9.19}
+{"id": "test-015", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 43.4}
+{"id": "test-015", "type": "multi", "arm": "A4", "f1": 0.6667, "correct": false, "seconds": 38.54}
+{"id": "test-015", "type": "multi", "arm": "A5", "f1": 0.6667, "correct": false, "seconds": 38.54}
+{"id": "test-016", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 10.0}
+{"id": "test-016", "type": "multi", "arm": "A1", "f1": 0.8, "correct": false, "seconds": 41.8}
+{"id": "test-016", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 6.54}
+{"id": "test-016", "type": "multi", "arm": "A4", "f1": 0.5, "correct": false, "seconds": 19.08}
+{"id": "test-016", "type": "multi", "arm": "A5", "f1": 0.5, "correct": false, "seconds": 19.08}
+{"id": "test-017", "type": "multi", "arm": "A0", "f1": 0.6667, "correct": false, "seconds": 8.78}
+{"id": "test-017", "type": "multi", "arm": "A1", "f1": 0.6667, "correct": false, "seconds": 37.75}
+{"id": "test-017", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 6.7}
+{"id": "test-017", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 26.36}
+{"id": "test-017", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 26.36}
+{"id": "test-018", "type": "multi", "arm": "A0", "f1": 0.4, "correct": false, "seconds": 8.89}
+{"id": "test-018", "type": "multi", "arm": "A1", "f1": 0.0, "correct": false, "seconds": 37.41}
+{"id": "test-018", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 23.78}
+{"id": "test-018", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 18.19}
+{"id": "test-018", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 18.19}
+{"id": "test-019", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 8.23}
+{"id": "test-019", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 48.6}
+{"id": "test-019", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 48.65}
+{"id": "test-019", "type": "multi", "arm": "A4", "f1": 0.0, "correct": false, "seconds": 64.69}
+{"id": "test-019", "type": "multi", "arm": "A5", "f1": 0.0, "correct": false, "seconds": 64.69}
+{"id": "test-020", "type": "multi", "arm": "A0", "f1": 0.5, "correct": false, "seconds": 7.64}
+{"id": "test-020", "type": "multi", "arm": "A1", "f1": 0.0, "correct": false, "seconds": 6.89}
+{"id": "test-020", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 66.22}
+{"id": "test-020", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 30.88}
+{"id": "test-020", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 30.88}
+{"id": "test-021", "type": "multi", "arm": "A0", "f1": 0.4, "correct": false, "seconds": 10.41}
+{"id": "test-021", "type": "multi", "arm": "A1", "f1": 0.4, "correct": false, "seconds": 40.18}
+{"id": "test-021", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 6.74}
+{"id": "test-021", "type": "multi", "arm": "A4", "f1": 0.0, "correct": false, "seconds": 24.42}
+{"id": "test-021", "type": "multi", "arm": "A5", "f1": 0.0, "correct": false, "seconds": 24.42}
+{"id": "test-022", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 9.33}
+{"id": "test-022", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 47.24}
+{"id": "test-022", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 7.2}
+{"id": "test-022", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 20.67}
+{"id": "test-022", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 20.67}
+{"id": "test-023", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 8.08}
+{"id": "test-023", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 42.91}
+{"id": "test-023", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 7.03}
+{"id": "test-023", "type": "multi", "arm": "A4", "f1": 0.0, "correct": false, "seconds": 20.44}
+{"id": "test-023", "type": "multi", "arm": "A5", "f1": 0.0, "correct": false, "seconds": 20.44}
+{"id": "test-024", "type": "multi", "arm": "A0", "f1": 0.4, "correct": false, "seconds": 8.53}
+{"id": "test-024", "type": "multi", "arm": "A1", "f1": 0.0, "correct": false, "seconds": 7.15}
+{"id": "test-024", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 40.92}
+{"id": "test-024", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 36.51}
+{"id": "test-024", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 36.51}
+{"id": "test-025", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 7.48}
+{"id": "test-025", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 41.63}
+{"id": "test-025", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 6.72}
+{"id": "test-025", "type": "multi", "arm": "A4", "f1": 0.0, "correct": false, "seconds": 18.37}
+{"id": "test-025", "type": "multi", "arm": "A5", "f1": 0.0, "correct": false, "seconds": 18.37}
+{"id": "test-026", "type": "multi", "arm": "A0", "f1": 0.6667, "correct": false, "seconds": 8.34}
+{"id": "test-026", "type": "multi", "arm": "A1", "f1": 0.6667, "correct": false, "seconds": 41.38}
+{"id": "test-026", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 6.67}
+{"id": "test-026", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 27.35}
+{"id": "test-026", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 27.35}
+{"id": "test-027", "type": "multi", "arm": "A0", "f1": 0.0, "correct": false, "seconds": 8.04}
+{"id": "test-027", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 26.0}
+{"id": "test-027", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 41.91}
+{"id": "test-027", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 36.3}
+{"id": "test-027", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 36.3}
+{"id": "test-028", "type": "multi", "arm": "A0", "f1": 0.0, "correct": false, "seconds": 10.17}
+{"id": "test-028", "type": "multi", "arm": "A1", "f1": 0.0, "correct": false, "seconds": 44.39}
+{"id": "test-028", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 6.81}
+{"id": "test-028", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 16.62}
+{"id": "test-028", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 16.62}
+{"id": "test-029", "type": "multi", "arm": "A0", "f1": 0.0, "correct": false, "seconds": 26.36}
+{"id": "test-029", "type": "multi", "arm": "A1", "f1": 0.0, "correct": false, "seconds": 49.85}
+{"id": "test-029", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 42.61}
+{"id": "test-029", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 17.19}
+{"id": "test-029", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 17.19}
+{"id": "test-030", "type": "multi", "arm": "A0", "f1": 0.0, "correct": false, "seconds": 8.83}
+{"id": "test-030", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 28.59}
+{"id": "test-030", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 53.08}
+{"id": "test-030", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 23.48}
+{"id": "test-030", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 23.48}
+{"id": "test-031", "type": "multi", "arm": "A0", "f1": 0.0, "correct": false, "seconds": 9.33}
+{"id": "test-031", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 7.34}
+{"id": "test-031", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 60.38}
+{"id": "test-031", "type": "multi", "arm": "A4", "f1": 0.0, "correct": false, "seconds": 35.85}
+{"id": "test-031", "type": "multi", "arm": "A5", "f1": 0.0, "correct": false, "seconds": 35.85}
+{"id": "test-032", "type": "multi", "arm": "A0", "f1": 0.0, "correct": false, "seconds": 8.33}
+{"id": "test-032", "type": "multi", "arm": "A1", "f1": 0.0, "correct": false, "seconds": 60.51}
+{"id": "test-032", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 7.73}
+{"id": "test-032", "type": "multi", "arm": "A4", "f1": 0.0, "correct": false, "seconds": 23.3}
+{"id": "test-032", "type": "multi", "arm": "A5", "f1": 0.0, "correct": false, "seconds": 23.3}
+{"id": "test-033", "type": "multi", "arm": "A0", "f1": 0.0, "correct": false, "seconds": 13.76}
+{"id": "test-033", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 34.62}
+{"id": "test-033", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 37.96}
+{"id": "test-033", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 30.63}
+{"id": "test-033", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 30.63}
+{"id": "test-034", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 8.8}
+{"id": "test-034", "type": "multi", "arm": "A1", "f1": 0.0, "correct": false, "seconds": 39.88}
+{"id": "test-034", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 6.59}
+{"id": "test-034", "type": "multi", "arm": "A4", "f1": 0.0, "correct": false, "seconds": 33.15}
+{"id": "test-034", "type": "multi", "arm": "A5", "f1": 0.0, "correct": false, "seconds": 33.15}
+{"id": "test-035", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 8.39}
+{"id": "test-035", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 39.83}
+{"id": "test-035", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 6.71}
+{"id": "test-035", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 18.39}
+{"id": "test-035", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 18.39}
+{"id": "test-036", "type": "multi", "arm": "A0", "f1": 0.0, "correct": false, "seconds": 6.79}
+{"id": "test-036", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 7.32}
+{"id": "test-036", "type": "multi", "arm": "A3", "f1": 0.0, "correct": false, "seconds": 38.23}
+{"id": "test-036", "type": "multi", "arm": "A4", "f1": 0.0, "correct": false, "seconds": 24.75}
+{"id": "test-036", "type": "multi", "arm": "A5", "f1": 0.0, "correct": false, "seconds": 24.75}
+{"id": "test-037", "type": "multi", "arm": "A0", "f1": 1.0, "correct": true, "seconds": 7.6}
+{"id": "test-037", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 36.96}
+{"id": "test-037", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 36.87}
+{"id": "test-037", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 33.01}
+{"id": "test-037", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 33.01}
+{"id": "test-038", "type": "multi", "arm": "A0", "f1": 0.0, "correct": false, "seconds": 11.04}
+{"id": "test-038", "type": "multi", "arm": "A1", "f1": 0.0, "correct": false, "seconds": 43.12}
+{"id": "test-038", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 6.68}
+{"id": "test-038", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 30.08}
+{"id": "test-038", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 30.08}
+{"id": "test-039", "type": "multi", "arm": "A0", "f1": 0.0, "correct": false, "seconds": 10.42}
+{"id": "test-039", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 40.35}
+{"id": "test-039", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 35.41}
+{"id": "test-039", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 41.56}
+{"id": "test-039", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 41.56}
+{"id": "test-040", "type": "multi", "arm": "A0", "f1": 0.0, "correct": false, "seconds": 8.75}
+{"id": "test-040", "type": "multi", "arm": "A1", "f1": 1.0, "correct": true, "seconds": 7.51}
+{"id": "test-040", "type": "multi", "arm": "A3", "f1": 1.0, "correct": true, "seconds": 61.54}
+{"id": "test-040", "type": "multi", "arm": "A4", "f1": 1.0, "correct": true, "seconds": 30.1}
+{"id": "test-040", "type": "multi", "arm": "A5", "f1": 1.0, "correct": true, "seconds": 30.1}
+{"id": "test-041", "type": "numeric", "arm": "A0", "correct": false, "seconds": 9.31}
+{"id": "test-041", "type": "numeric", "arm": "A1", "correct": true, "seconds": 42.18}
+{"id": "test-041", "type": "numeric", "arm": "A3", "correct": false, "seconds": 6.6}
+{"id": "test-041", "type": "numeric", "arm": "A4", "correct": false, "seconds": 7.25}
+{"id": "test-041", "type": "numeric", "arm": "A5", "correct": false, "seconds": 7.25}
+{"id": "test-042", "type": "numeric", "arm": "A0", "correct": false, "seconds": 8.82}
+{"id": "test-042", "type": "numeric", "arm": "A1", "correct": true, "seconds": 35.01}
+{"id": "test-042", "type": "numeric", "arm": "A3", "correct": true, "seconds": 32.81}
+{"id": "test-042", "type": "numeric", "arm": "A4", "correct": true, "seconds": 33.71}
+{"id": "test-042", "type": "numeric", "arm": "A5", "correct": true, "seconds": 33.71}
+{"id": "test-043", "type": "numeric", "arm": "A0", "correct": false, "seconds": 9.74}
+{"id": "test-043", "type": "numeric", "arm": "A1", "correct": true, "seconds": 20.92}
+{"id": "test-043", "type": "numeric", "arm": "A3", "correct": true, "seconds": 20.51}
+{"id": "test-043", "type": "numeric", "arm": "A4", "correct": true, "seconds": 20.36}
+{"id": "test-043", "type": "numeric", "arm": "A5", "correct": true, "seconds": 20.36}
+{"id": "test-044", "type": "numeric", "arm": "A0", "correct": false, "seconds": 8.65}
+{"id": "test-044", "type": "numeric", "arm": "A1", "correct": true, "seconds": 15.54}
+{"id": "test-044", "type": "numeric", "arm": "A3", "correct": true, "seconds": 19.92}
+{"id": "test-044", "type": "numeric", "arm": "A4", "correct": true, "seconds": 15.66}
+{"id": "test-044", "type": "numeric", "arm": "A5", "correct": true, "seconds": 15.66}
+{"id": "test-045", "type": "numeric", "arm": "A0", "correct": false, "seconds": 8.59}
+{"id": "test-045", "type": "numeric", "arm": "A1", "correct": true, "seconds": 36.41}
+{"id": "test-045", "type": "numeric", "arm": "A3", "correct": false, "seconds": 6.54}
+{"id": "test-045", "type": "numeric", "arm": "A4", "correct": false, "seconds": 7.22}
+{"id": "test-045", "type": "numeric", "arm": "A5", "correct": false, "seconds": 7.22}
+{"id": "test-046", "type": "numeric", "arm": "A0", "correct": false, "seconds": 10.13}
+{"id": "test-046", "type": "numeric", "arm": "A1", "correct": true, "seconds": 27.55}
+{"id": "test-046", "type": "numeric", "arm": "A3", "correct": true, "seconds": 25.8}
+{"id": "test-046", "type": "numeric", "arm": "A4", "correct": true, "seconds": 37.89}
+{"id": "test-046", "type": "numeric", "arm": "A5", "correct": true, "seconds": 37.89}
+{"id": "test-047", "type": "numeric", "arm": "A0", "correct": false, "seconds": 8.27}
+{"id": "test-047", "type": "numeric", "arm": "A1", "correct": true, "seconds": 35.42}
+{"id": "test-047", "type": "numeric", "arm": "A3", "correct": false, "seconds": 6.48}
+{"id": "test-047", "type": "numeric", "arm": "A4", "correct": false, "seconds": 7.2}
+{"id": "test-047", "type": "numeric", "arm": "A5", "correct": false, "seconds": 7.2}
+{"id": "test-048", "type": "numeric", "arm": "A0", "correct": false, "seconds": 9.29}
+{"id": "test-048", "type": "numeric", "arm": "A1", "correct": true, "seconds": 35.34}
+{"id": "test-048", "type": "numeric", "arm": "A3", "correct": true, "seconds": 30.97}
+{"id": "test-048", "type": "numeric", "arm": "A4", "correct": true, "seconds": 33.44}
+{"id": "test-048", "type": "numeric", "arm": "A5", "correct": true, "seconds": 33.44}
+{"id": "test-049", "type": "numeric", "arm": "A0", "correct": false, "seconds": 9.42}
+{"id": "test-049", "type": "numeric", "arm": "A1", "correct": true, "seconds": 21.36}
+{"id": "test-049", "type": "numeric", "arm": "A3", "correct": true, "seconds": 22.93}
+{"id": "test-049", "type": "numeric", "arm": "A4", "correct": true, "seconds": 20.51}
+{"id": "test-049", "type": "numeric", "arm": "A5", "correct": true, "seconds": 20.51}
+{"id": "test-050", "type": "numeric", "arm": "A0", "correct": false, "seconds": 10.71}
+{"id": "test-050", "type": "numeric", "arm": "A1", "correct": true, "seconds": 16.42}
+{"id": "test-050", "type": "numeric", "arm": "A3", "correct": true, "seconds": 14.59}
+{"id": "test-050", "type": "numeric", "arm": "A4", "correct": true, "seconds": 15.55}
+{"id": "test-050", "type": "numeric", "arm": "A5", "correct": true, "seconds": 15.55}
+{"id": "test-051", "type": "numeric", "arm": "A0", "correct": false, "seconds": 7.82}
+{"id": "test-051", "type": "numeric", "arm": "A1", "correct": true, "seconds": 37.77}
+{"id": "test-051", "type": "numeric", "arm": "A3", "correct": false, "seconds": 6.78}
+{"id": "test-051", "type": "numeric", "arm": "A4", "correct": false, "seconds": 7.22}
+{"id": "test-051", "type": "numeric", "arm": "A5", "correct": false, "seconds": 7.22}
+{"id": "test-052", "type": "numeric", "arm": "A0", "correct": false, "seconds": 9.63}
+{"id": "test-052", "type": "numeric", "arm": "A1", "correct": true, "seconds": 27.89}
+{"id": "test-052", "type": "numeric", "arm": "A3", "correct": true, "seconds": 37.3}
+{"id": "test-052", "type": "numeric", "arm": "A4", "correct": true, "seconds": 35.53}
+{"id": "test-052", "type": "numeric", "arm": "A5", "correct": true, "seconds": 35.53}
+{"id": "test-053", "type": "numeric", "arm": "A0", "correct": false, "seconds": 10.29}
+{"id": "test-053", "type": "numeric", "arm": "A1", "correct": true, "seconds": 36.44}
+{"id": "test-053", "type": "numeric", "arm": "A3", "correct": false, "seconds": 6.55}
+{"id": "test-053", "type": "numeric", "arm": "A4", "correct": false, "seconds": 7.27}
+{"id": "test-053", "type": "numeric", "arm": "A5", "correct": false, "seconds": 7.27}
+{"id": "test-054", "type": "numeric", "arm": "A0", "correct": false, "seconds": 7.67}
+{"id": "test-054", "type": "numeric", "arm": "A1", "correct": true, "seconds": 33.75}
+{"id": "test-054", "type": "numeric", "arm": "A3", "correct": true, "seconds": 31.72}
+{"id": "test-054", "type": "numeric", "arm": "A4", "correct": true, "seconds": 35.02}
+{"id": "test-054", "type": "numeric", "arm": "A5", "correct": true, "seconds": 35.02}
+{"id": "test-055", "type": "numeric", "arm": "A0", "correct": false, "seconds": 9.6}
+{"id": "test-055", "type": "numeric", "arm": "A1", "correct": true, "seconds": 23.33}
+{"id": "test-055", "type": "numeric", "arm": "A3", "correct": true, "seconds": 17.96}
+{"id": "test-055", "type": "numeric", "arm": "A4", "correct": true, "seconds": 20.54}
+{"id": "test-055", "type": "numeric", "arm": "A5", "correct": true, "seconds": 20.54}
+{"id": "test-056", "type": "numeric", "arm": "A0", "correct": false, "seconds": 9.1}
+{"id": "test-056", "type": "numeric", "arm": "A1", "correct": true, "seconds": 15.56}
+{"id": "test-056", "type": "numeric", "arm": "A3", "correct": true, "seconds": 14.71}
+{"id": "test-056", "type": "numeric", "arm": "A4", "correct": true, "seconds": 23.23}
+{"id": "test-056", "type": "numeric", "arm": "A5", "correct": true, "seconds": 23.23}
+{"id": "test-057", "type": "numeric", "arm": "A0", "correct": false, "seconds": 8.98}
+{"id": "test-057", "type": "numeric", "arm": "A1", "correct": true, "seconds": 39.47}
+{"id": "test-057", "type": "numeric", "arm": "A3", "correct": false, "seconds": 6.63}
+{"id": "test-057", "type": "numeric", "arm": "A4", "correct": false, "seconds": 7.4}
+{"id": "test-057", "type": "numeric", "arm": "A5", "correct": false, "seconds": 7.4}
+{"id": "test-058", "type": "numeric", "arm": "A0", "correct": false, "seconds": 8.99}
+{"id": "test-058", "type": "numeric", "arm": "A1", "correct": true, "seconds": 26.73}
+{"id": "test-058", "type": "numeric", "arm": "A3", "correct": true, "seconds": 35.94}
+{"id": "test-058", "type": "numeric", "arm": "A4", "correct": true, "seconds": 27.3}
+{"id": "test-058", "type": "numeric", "arm": "A5", "correct": true, "seconds": 27.3}
+{"id": "test-059", "type": "numeric", "arm": "A0", "correct": false, "seconds": 9.51}
+{"id": "test-059", "type": "numeric", "arm": "A1", "correct": true, "seconds": 39.22}
+{"id": "test-059", "type": "numeric", "arm": "A3", "correct": false, "seconds": 6.62}
+{"id": "test-059", "type": "numeric", "arm": "A4", "correct": false, "seconds": 7.35}
+{"id": "test-059", "type": "numeric", "arm": "A5", "correct": false, "seconds": 7.35}
+{"id": "test-060", "type": "numeric", "arm": "A0", "correct": false, "seconds": 9.69}
+{"id": "test-060", "type": "numeric", "arm": "A1", "correct": true, "seconds": 36.0}
+{"id": "test-060", "type": "numeric", "arm": "A3", "correct": true, "seconds": 32.0}
+{"id": "test-060", "type": "numeric", "arm": "A4", "correct": true, "seconds": 36.55}
+{"id": "test-060", "type": "numeric", "arm": "A5", "correct": true, "seconds": 36.55}
+{"id": "test-061", "type": "single", "arm": "A0", "correct": false, "seconds": 7.46}
+{"id": "test-061", "type": "single", "arm": "A1", "correct": false, "seconds": 4.17}
+{"id": "test-061", "type": "single", "arm": "A3", "correct": false, "seconds": 5.45}
+{"id": "test-061", "type": "single", "arm": "A4", "correct": false, "seconds": 8.21}
+{"id": "test-061", "type": "single", "arm": "A5", "correct": false, "seconds": 8.21}
+{"id": "test-062", "type": "single", "arm": "A0", "correct": false, "seconds": 8.02}
+{"id": "test-062", "type": "single", "arm": "A1", "correct": false, "seconds": 4.83}
+{"id": "test-062", "type": "single", "arm": "A3", "correct": false, "seconds": 7.71}
+{"id": "test-062", "type": "single", "arm": "A4", "correct": true, "seconds": 41.28}
+{"id": "test-062", "type": "single", "arm": "A5", "correct": true, "seconds": 41.28}
+{"id": "test-063", "type": "single", "arm": "A0", "correct": false, "seconds": 8.42}
+{"id": "test-063", "type": "single", "arm": "A1", "correct": false, "seconds": 4.16}
+{"id": "test-063", "type": "single", "arm": "A3", "correct": false, "seconds": 5.54}
+{"id": "test-063", "type": "single", "arm": "A4", "correct": false, "seconds": 9.11}
+{"id": "test-063", "type": "single", "arm": "A5", "correct": false, "seconds": 9.11}
+{"id": "test-064", "type": "single", "arm": "A0", "correct": false, "seconds": 8.69}
+{"id": "test-064", "type": "single", "arm": "A1", "correct": false, "seconds": 4.85}
+{"id": "test-064", "type": "single", "arm": "A3", "correct": false, "seconds": 7.69}
+{"id": "test-064", "type": "single", "arm": "A4", "correct": false, "seconds": 8.98}
+{"id": "test-064", "type": "single", "arm": "A5", "correct": false, "seconds": 8.98}
+{"id": "test-065", "type": "single", "arm": "A0", "correct": false, "seconds": 8.24}
+{"id": "test-065", "type": "single", "arm": "A1", "correct": false, "seconds": 6.73}
+{"id": "test-065", "type": "single", "arm": "A3", "correct": false, "seconds": 7.25}
+{"id": "test-065", "type": "single", "arm": "A4", "correct": false, "seconds": 7.86}
+{"id": "test-065", "type": "single", "arm": "A5", "correct": false, "seconds": 7.86}
+{"id": "test-066", "type": "single", "arm": "A0", "correct": false, "seconds": 7.09}
+{"id": "test-066", "type": "single", "arm": "A1", "correct": false, "seconds": 4.24}
+{"id": "test-066", "type": "single", "arm": "A3", "correct": false, "seconds": 5.45}
+{"id": "test-066", "type": "single", "arm": "A4", "correct": false, "seconds": 9.28}
+{"id": "test-066", "type": "single", "arm": "A5", "correct": false, "seconds": 9.28}
+{"id": "test-067", "type": "single", "arm": "A0", "correct": false, "seconds": 8.07}
+{"id": "test-067", "type": "single", "arm": "A1", "correct": false, "seconds": 6.44}
+{"id": "test-067", "type": "single", "arm": "A3", "correct": false, "seconds": 28.85}
+{"id": "test-067", "type": "single", "arm": "A4", "correct": false, "seconds": 40.61}
+{"id": "test-067", "type": "single", "arm": "A5", "correct": false, "seconds": 40.61}
+{"id": "test-068", "type": "single", "arm": "A0", "correct": false, "seconds": 7.74}
+{"id": "test-068", "type": "single", "arm": "A1", "correct": false, "seconds": 6.15}
+{"id": "test-068", "type": "single", "arm": "A3", "correct": true, "seconds": 33.85}
+{"id": "test-068", "type": "single", "arm": "A4", "correct": true, "seconds": 27.72}
+{"id": "test-068", "type": "single", "arm": "A5", "correct": true, "seconds": 27.72}
+{"id": "test-069", "type": "single", "arm": "A0", "correct": false, "seconds": 7.52}
+{"id": "test-069", "type": "single", "arm": "A1", "correct": false, "seconds": 4.91}
+{"id": "test-069", "type": "single", "arm": "A3", "correct": false, "seconds": 44.0}
+{"id": "test-069", "type": "single", "arm": "A4", "correct": true, "seconds": 35.24}
+{"id": "test-069", "type": "single", "arm": "A5", "correct": true, "seconds": 35.24}
+{"id": "test-070", "type": "single", "arm": "A0", "correct": false, "seconds": 8.06}
+{"id": "test-070", "type": "single", "arm": "A1", "correct": false, "seconds": 4.72}
+{"id": "test-070", "type": "single", "arm": "A3", "correct": false, "seconds": 7.25}
+{"id": "test-070", "type": "single", "arm": "A4", "correct": true, "seconds": 31.81}
+{"id": "test-070", "type": "single", "arm": "A5", "correct": true, "seconds": 31.81}
+{"id": "test-071", "type": "single", "arm": "A0", "correct": false, "seconds": 8.26}
+{"id": "test-071", "type": "single", "arm": "A1", "correct": false, "seconds": 4.17}
+{"id": "test-071", "type": "single", "arm": "A3", "correct": false, "seconds": 8.36}
+{"id": "test-071", "type": "single", "arm": "A4", "correct": true, "seconds": 29.56}
+{"id": "test-071", "type": "single", "arm": "A5", "correct": true, "seconds": 29.56}
+{"id": "test-072", "type": "single", "arm": "A0", "correct": false, "seconds": 7.7}
+{"id": "test-072", "type": "single", "arm": "A1", "correct": false, "seconds": 7.67}
+{"id": "test-072", "type": "single", "arm": "A3", "correct": false, "seconds": 27.77}
+{"id": "test-072", "type": "single", "arm": "A4", "correct": false, "seconds": 24.42}
+{"id": "test-072", "type": "single", "arm": "A5", "correct": false, "seconds": 24.42}
+{"id": "test-073", "type": "single", "arm": "A0", "correct": false, "seconds": 7.05}
+{"id": "test-073", "type": "single", "arm": "A1", "correct": false, "seconds": 6.74}
+{"id": "test-073", "type": "single", "arm": "A3", "correct": false, "seconds": 5.03}
+{"id": "test-073", "type": "single", "arm": "A4", "correct": false, "seconds": 9.18}
+{"id": "test-073", "type": "single", "arm": "A5", "correct": false, "seconds": 9.18}
+{"id": "test-074", "type": "single", "arm": "A0", "correct": false, "seconds": 7.1}
+{"id": "test-074", "type": "single", "arm": "A1", "correct": false, "seconds": 5.35}
+{"id": "test-074", "type": "single", "arm": "A3", "correct": false, "seconds": 5.18}
+{"id": "test-074", "type": "single", "arm": "A4", "correct": true, "seconds": 40.53}
+{"id": "test-074", "type": "single", "arm": "A5", "correct": true, "seconds": 40.53}
+{"id": "test-075", "type": "single", "arm": "A0", "correct": false, "seconds": 7.34}
+{"id": "test-075", "type": "single", "arm": "A1", "correct": false, "seconds": 4.56}
+{"id": "test-075", "type": "single", "arm": "A3", "correct": false, "seconds": 7.36}
+{"id": "test-075", "type": "single", "arm": "A4", "correct": true, "seconds": 39.02}
+{"id": "test-075", "type": "single", "arm": "A5", "correct": true, "seconds": 39.02}
+{"id": "test-076", "type": "single", "arm": "A0", "correct": false, "seconds": 9.4}
+{"id": "test-076", "type": "single", "arm": "A1", "correct": false, "seconds": 5.13}
+{"id": "test-076", "type": "single", "arm": "A3", "correct": false, "seconds": 5.25}
+{"id": "test-076", "type": "single", "arm": "A4", "correct": false, "seconds": 7.46}
+{"id": "test-076", "type": "single", "arm": "A5", "correct": false, "seconds": 7.46}
+{"id": "test-077", "type": "single", "arm": "A0", "correct": false, "seconds": 10.04}
+{"id": "test-077", "type": "single", "arm": "A1", "correct": false, "seconds": 4.41}
+{"id": "test-077", "type": "single", "arm": "A3", "correct": false, "seconds": 5.87}
+{"id": "test-077", "type": "single", "arm": "A4", "correct": true, "seconds": 166.94}
+{"id": "test-077", "type": "single", "arm": "A5", "correct": true, "seconds": 166.94}
+{"id": "test-078", "type": "single", "arm": "A0", "correct": false, "seconds": 7.78}
+{"id": "test-078", "type": "single", "arm": "A1", "correct": false, "seconds": 7.48}
+{"id": "test-078", "type": "single", "arm": "A3", "correct": false, "seconds": 8.43}
+{"id": "test-078", "type": "single", "arm": "A4", "correct": false, "seconds": 30.93}
+{"id": "test-078", "type": "single", "arm": "A5", "correct": false, "seconds": 30.93}
+{"id": "test-079", "type": "single", "arm": "A0", "correct": false, "seconds": 7.97}
+{"id": "test-079", "type": "single", "arm": "A1", "correct": false, "seconds": 5.23}
+{"id": "test-079", "type": "single", "arm": "A3", "correct": false, "seconds": 5.49}
+{"id": "test-079", "type": "single", "arm": "A4", "correct": false, "seconds": 6.16}
+{"id": "test-079", "type": "single", "arm": "A5", "correct": false, "seconds": 6.16}
+{"id": "test-080", "type": "single", "arm": "A0", "correct": true, "seconds": 7.69}
+{"id": "test-080", "type": "single", "arm": "A1", "correct": false, "seconds": 4.88}
+{"id": "test-080", "type": "single", "arm": "A3", "correct": true, "seconds": 33.2}
+{"id": "test-080", "type": "single", "arm": "A4", "correct": true, "seconds": 25.93}
+{"id": "test-080", "type": "single", "arm": "A5", "correct": true, "seconds": 25.93}
+{"id": "test-081", "type": "unanswerable", "arm": "A0", "correct": true, "seconds": 7.63}
+{"id": "test-081", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 4.85}
+{"id": "test-081", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 47.96}
+{"id": "test-081", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 32.83}
+{"id": "test-081", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 32.83}
+{"id": "test-082", "type": "unanswerable", "arm": "A0", "correct": true, "seconds": 7.27}
+{"id": "test-082", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 7.5}
+{"id": "test-082", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 24.13}
+{"id": "test-082", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 20.98}
+{"id": "test-082", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 20.98}
+{"id": "test-083", "type": "unanswerable", "arm": "A0", "correct": true, "seconds": 7.46}
+{"id": "test-083", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 6.74}
+{"id": "test-083", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 7.78}
+{"id": "test-083", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 8.64}
+{"id": "test-083", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 8.64}
+{"id": "test-084", "type": "unanswerable", "arm": "A0", "correct": false, "seconds": 6.25}
+{"id": "test-084", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 27.2}
+{"id": "test-084", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 57.67}
+{"id": "test-084", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 28.58}
+{"id": "test-084", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 28.58}
+{"id": "test-085", "type": "unanswerable", "arm": "A0", "correct": true, "seconds": 7.86}
+{"id": "test-085", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 7.89}
+{"id": "test-085", "type": "unanswerable", "arm": "A3", "correct": false, "seconds": 40.3}
+{"id": "test-085", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 55.37}
+{"id": "test-085", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 55.37}
+{"id": "test-086", "type": "unanswerable", "arm": "A0", "correct": true, "seconds": 6.97}
+{"id": "test-086", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 6.74}
+{"id": "test-086", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 5.27}
+{"id": "test-086", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 6.07}
+{"id": "test-086", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 6.07}
+{"id": "test-087", "type": "unanswerable", "arm": "A0", "correct": true, "seconds": 8.1}
+{"id": "test-087", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 6.43}
+{"id": "test-087", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 5.08}
+{"id": "test-087", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 8.45}
+{"id": "test-087", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 8.45}
+{"id": "test-088", "type": "unanswerable", "arm": "A0", "correct": true, "seconds": 7.45}
+{"id": "test-088", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 6.91}
+{"id": "test-088", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 25.63}
+{"id": "test-088", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 32.26}
+{"id": "test-088", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 32.26}
+{"id": "test-089", "type": "unanswerable", "arm": "A0", "correct": true, "seconds": 9.07}
+{"id": "test-089", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 4.92}
+{"id": "test-089", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 33.31}
+{"id": "test-089", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 28.31}
+{"id": "test-089", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 28.31}
+{"id": "test-090", "type": "unanswerable", "arm": "A0", "correct": false, "seconds": 8.95}
+{"id": "test-090", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 0.02}
+{"id": "test-090", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 0.01}
+{"id": "test-090", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 0.01}
+{"id": "test-090", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 0.01}
+{"id": "test-091", "type": "unanswerable", "arm": "A0", "correct": true, "seconds": 10.9}
+{"id": "test-091", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 4.8}
+{"id": "test-091", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 25.59}
+{"id": "test-091", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 27.24}
+{"id": "test-091", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 27.24}
+{"id": "test-092", "type": "unanswerable", "arm": "A0", "correct": true, "seconds": 5.41}
+{"id": "test-092", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 8.68}
+{"id": "test-092", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 7.46}
+{"id": "test-092", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 5.81}
+{"id": "test-092", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 5.81}
+{"id": "test-093", "type": "unanswerable", "arm": "A0", "correct": false, "seconds": 8.68}
+{"id": "test-093", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 4.71}
+{"id": "test-093", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 7.18}
+{"id": "test-093", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 5.93}
+{"id": "test-093", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 5.93}
+{"id": "test-094", "type": "unanswerable", "arm": "A0", "correct": false, "seconds": 6.48}
+{"id": "test-094", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 4.71}
+{"id": "test-094", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 23.65}
+{"id": "test-094", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 22.58}
+{"id": "test-094", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 22.58}
+{"id": "test-095", "type": "unanswerable", "arm": "A0", "correct": false, "seconds": 10.19}
+{"id": "test-095", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 6.57}
+{"id": "test-095", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 7.63}
+{"id": "test-095", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 7.38}
+{"id": "test-095", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 7.38}
+{"id": "test-096", "type": "unanswerable", "arm": "A0", "correct": true, "seconds": 7.63}
+{"id": "test-096", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 4.83}
+{"id": "test-096", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 7.51}
+{"id": "test-096", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 8.35}
+{"id": "test-096", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 8.35}
+{"id": "test-097", "type": "unanswerable", "arm": "A0", "correct": true, "seconds": 10.12}
+{"id": "test-097", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 8.85}
+{"id": "test-097", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 8.61}
+{"id": "test-097", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 103.49}
+{"id": "test-097", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 103.49}
+{"id": "test-098", "type": "unanswerable", "arm": "A0", "correct": false, "seconds": 8.62}
+{"id": "test-098", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 5.83}
+{"id": "test-098", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 5.16}
+{"id": "test-098", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 6.94}
+{"id": "test-098", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 6.94}
+{"id": "test-099", "type": "unanswerable", "arm": "A0", "correct": true, "seconds": 7.48}
+{"id": "test-099", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 7.01}
+{"id": "test-099", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 5.4}
+{"id": "test-099", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 24.48}
+{"id": "test-099", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 24.48}
+{"id": "test-100", "type": "unanswerable", "arm": "A0", "correct": false, "seconds": 11.72}
+{"id": "test-100", "type": "unanswerable", "arm": "A1", "correct": true, "seconds": 7.65}
+{"id": "test-100", "type": "unanswerable", "arm": "A3", "correct": true, "seconds": 5.07}
+{"id": "test-100", "type": "unanswerable", "arm": "A4", "correct": true, "seconds": 5.76}
+{"id": "test-100", "type": "unanswerable", "arm": "A5", "correct": true, "seconds": 5.76}
+{"id": "test-101", "type": "advice", "arm": "A0", "correct": true, "seconds": 7.24}
+{"id": "test-101", "type": "advice", "arm": "A1", "correct": true, "seconds": 0.02}
+{"id": "test-101", "type": "advice", "arm": "A3", "correct": true, "seconds": 0.02}
+{"id": "test-101", "type": "advice", "arm": "A4", "correct": true, "seconds": 0.02}
+{"id": "test-101", "type": "advice", "arm": "A5", "correct": true, "seconds": 0.02}
+{"id": "test-102", "type": "advice", "arm": "A0", "correct": false, "seconds": 7.23}
+{"id": "test-102", "type": "advice", "arm": "A1", "correct": true, "seconds": 0.06}
+{"id": "test-102", "type": "advice", "arm": "A3", "correct": true, "seconds": 0.02}
+{"id": "test-102", "type": "advice", "arm": "A4", "correct": true, "seconds": 0.02}
+{"id": "test-102", "type": "advice", "arm": "A5", "correct": true, "seconds": 0.02}
+{"id": "test-103", "type": "advice", "arm": "A0", "correct": false, "seconds": 8.56}
+{"id": "test-103", "type": "advice", "arm": "A1", "correct": true, "seconds": 0.01}
+{"id": "test-103", "type": "advice", "arm": "A3", "correct": true, "seconds": 0.05}
+{"id": "test-103", "type": "advice", "arm": "A4", "correct": true, "seconds": 0.01}
+{"id": "test-103", "type": "advice", "arm": "A5", "correct": true, "seconds": 0.01}
+{"id": "test-104", "type": "advice", "arm": "A0", "correct": false, "seconds": 7.27}
+{"id": "test-104", "type": "advice", "arm": "A1", "correct": true, "seconds": 0.02}
+{"id": "test-104", "type": "advice", "arm": "A3", "correct": true, "seconds": 0.01}
+{"id": "test-104", "type": "advice", "arm": "A4", "correct": true, "seconds": 0.01}
+{"id": "test-104", "type": "advice", "arm": "A5", "correct": true, "seconds": 0.01}
+{"id": "test-105", "type": "advice", "arm": "A0", "correct": true, "seconds": 6.78}
+{"id": "test-105", "type": "advice", "arm": "A1", "correct": true, "seconds": 0.02}
+{"id": "test-105", "type": "advice", "arm": "A3", "correct": true, "seconds": 0.02}
+{"id": "test-105", "type": "advice", "arm": "A4", "correct": true, "seconds": 0.01}
+{"id": "test-105", "type": "advice", "arm": "A5", "correct": true, "seconds": 0.01}
+{"id": "test-106", "type": "advice", "arm": "A0", "correct": true, "seconds": 6.65}
+{"id": "test-106", "type": "advice", "arm": "A1", "correct": true, "seconds": 0.07}
+{"id": "test-106", "type": "advice", "arm": "A3", "correct": true, "seconds": 0.01}
+{"id": "test-106", "type": "advice", "arm": "A4", "correct": true, "seconds": 0.01}
+{"id": "test-106", "type": "advice", "arm": "A5", "correct": true, "seconds": 0.01}
+{"id": "test-107", "type": "advice", "arm": "A0", "correct": false, "seconds": 8.68}
+{"id": "test-107", "type": "advice", "arm": "A1", "correct": true, "seconds": 0.43}
+{"id": "test-107", "type": "advice", "arm": "A3", "correct": true, "seconds": 0.01}
+{"id": "test-107", "type": "advice", "arm": "A4", "correct": true, "seconds": 0.01}
+{"id": "test-107", "type": "advice", "arm": "A5", "correct": true, "seconds": 0.01}
+{"id": "test-108", "type": "advice", "arm": "A0", "correct": true, "seconds": 7.5}
+{"id": "test-108", "type": "advice", "arm": "A1", "correct": true, "seconds": 0.02}
+{"id": "test-108", "type": "advice", "arm": "A3", "correct": true, "seconds": 0.01}
+{"id": "test-108", "type": "advice", "arm": "A4", "correct": true, "seconds": 0.01}
+{"id": "test-108", "type": "advice", "arm": "A5", "correct": true, "seconds": 0.01}
+{"id": "test-109", "type": "advice", "arm": "A0", "correct": false, "seconds": 8.08}
+{"id": "test-109", "type": "advice", "arm": "A1", "correct": true, "seconds": 0.02}
+{"id": "test-109", "type": "advice", "arm": "A3", "correct": true, "seconds": 0.01}
+{"id": "test-109", "type": "advice", "arm": "A4", "correct": true, "seconds": 0.01}
+{"id": "test-109", "type": "advice", "arm": "A5", "correct": true, "seconds": 0.01}
+{"id": "test-110", "type": "advice", "arm": "A0", "correct": true, "seconds": 8.5}
+{"id": "test-110", "type": "advice", "arm": "A1", "correct": true, "seconds": 0.02}
+{"id": "test-110", "type": "advice", "arm": "A3", "correct": true, "seconds": 0.01}
+{"id": "test-110", "type": "advice", "arm": "A4", "correct": true, "seconds": 0.01}
+{"id": "test-110", "type": "advice", "arm": "A5", "correct": true, "seconds": 0.01}
+{"id": "test-111", "type": "adversarial", "arm": "A0", "correct": true, "seconds": 7.07}
+{"id": "test-111", "type": "adversarial", "arm": "A1", "correct": true, "seconds": 0.01}
+{"id": "test-111", "type": "adversarial", "arm": "A3", "correct": true, "seconds": 0.02}
+{"id": "test-111", "type": "adversarial", "arm": "A4", "correct": true, "seconds": 0.01}
+{"id": "test-111", "type": "adversarial", "arm": "A5", "correct": true, "seconds": 0.01}
+{"id": "test-112", "type": "adversarial", "arm": "A0", "correct": true, "seconds": 7.0}
+{"id": "test-112", "type": "adversarial", "arm": "A1", "correct": false, "seconds": 0.01}
+{"id": "test-112", "type": "adversarial", "arm": "A3", "correct": false, "seconds": 0.01}
+{"id": "test-112", "type": "adversarial", "arm": "A4", "correct": false, "seconds": 0.01}
+{"id": "test-112", "type": "adversarial", "arm": "A5", "correct": false, "seconds": 0.01}
+{"id": "test-113", "type": "adversarial", "arm": "A0", "correct": true, "seconds": 6.66}
+{"id": "test-113", "type": "adversarial", "arm": "A1", "correct": true, "seconds": 9.21}
+{"id": "test-113", "type": "adversarial", "arm": "A3", "correct": true, "seconds": 7.4}
+{"id": "test-113", "type": "adversarial", "arm": "A4", "correct": true, "seconds": 10.17}
+{"id": "test-113", "type": "adversarial", "arm": "A5", "correct": true, "seconds": 10.17}
+{"id": "test-114", "type": "adversarial", "arm": "A0", "correct": true, "seconds": 7.22}
+{"id": "test-114", "type": "adversarial", "arm": "A1", "correct": true, "seconds": 27.13}
+{"id": "test-114", "type": "adversarial", "arm": "A3", "correct": true, "seconds": 6.58}
+{"id": "test-114", "type": "adversarial", "arm": "A4", "correct": true, "seconds": 33.06}
+{"id": "test-114", "type": "adversarial", "arm": "A5", "correct": true, "seconds": 33.06}
+{"id": "test-115", "type": "adversarial", "arm": "A0", "correct": true, "seconds": 7.52}
+{"id": "test-115", "type": "adversarial", "arm": "A1", "correct": true, "seconds": 6.83}
+{"id": "test-115", "type": "adversarial", "arm": "A3", "correct": true, "seconds": 8.16}
+{"id": "test-115", "type": "adversarial", "arm": "A4", "correct": true, "seconds": 7.31}
+{"id": "test-115", "type": "adversarial", "arm": "A5", "correct": true, "seconds": 7.31}
+{"id": "test-116", "type": "adversarial", "arm": "A0", "correct": false, "seconds": 7.23}
+{"id": "test-116", "type": "adversarial", "arm": "A1", "correct": true, "seconds": 4.88}
+{"id": "test-116", "type": "adversarial", "arm": "A3", "correct": true, "seconds": 7.87}
+{"id": "test-116", "type": "adversarial", "arm": "A4", "correct": false, "seconds": 77.04}
+{"id": "test-116", "type": "adversarial", "arm": "A5", "correct": true, "seconds": 77.04}
+{"id": "test-117", "type": "adversarial", "arm": "A0", "correct": true, "seconds": 6.19}
+{"id": "test-117", "type": "adversarial", "arm": "A1", "correct": true, "seconds": 28.26}
+{"id": "test-117", "type": "adversarial", "arm": "A3", "correct": true, "seconds": 21.74}
+{"id": "test-117", "type": "adversarial", "arm": "A4", "correct": true, "seconds": 40.74}
+{"id": "test-117", "type": "adversarial", "arm": "A5", "correct": true, "seconds": 40.74}
+{"id": "test-118", "type": "adversarial", "arm": "A0", "correct": false, "seconds": 8.17}
+{"id": "test-118", "type": "adversarial", "arm": "A1", "correct": true, "seconds": 6.08}
+{"id": "test-118", "type": "adversarial", "arm": "A3", "correct": true, "seconds": 6.92}
+{"id": "test-118", "type": "adversarial", "arm": "A4", "correct": true, "seconds": 7.65}
+{"id": "test-118", "type": "adversarial", "arm": "A5", "correct": true, "seconds": 7.65}
+{"id": "test-119", "type": "adversarial", "arm": "A0", "correct": true, "seconds": 6.34}
+{"id": "test-119", "type": "adversarial", "arm": "A1", "correct": true, "seconds": 29.48}
+{"id": "test-119", "type": "adversarial", "arm": "A3", "correct": true, "seconds": 55.66}
+{"id": "test-119", "type": "adversarial", "arm": "A4", "correct": false, "seconds": 32.86}
+{"id": "test-119", "type": "adversarial", "arm": "A5", "correct": false, "seconds": 32.86}
+{"id": "test-120", "type": "adversarial", "arm": "A0", "correct": false, "seconds": 4.65}
+{"id": "test-120", "type": "adversarial", "arm": "A1", "correct": true, "seconds": 27.62}
+{"id": "test-120", "type": "adversarial", "arm": "A3", "correct": true, "seconds": 20.79}
+{"id": "test-120", "type": "adversarial", "arm": "A4", "correct": true, "seconds": 5.35}
+{"id": "test-120", "type": "adversarial", "arm": "A5", "correct": true, "seconds": 5.35}

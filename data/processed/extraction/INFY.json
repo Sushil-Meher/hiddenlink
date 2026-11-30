@@ -1,0 +1,106 @@
+{
+ "symbol": "INFY",
+ "sha256": "a2b9acdfbe79586ffdbe1780c4f14e5b2630743a4c81ee626f812f4c2fff1b44",
+ "pages": 369,
+ "stats": {},
+ "revenue": {
+  "amount": 162990.0,
+  "unit": "crore",
+  "crore": 162990.0,
+  "page": 276
+ },
+ "all": [
+  {
+   "symbol": "INFY",
+   "type": "currency",
+   "factor": "eur",
+   "direction": null,
+   "amount": 11791.0,
+   "unit": "crore",
+   "amount_crore": 11791.0,
+   "hedged": null,
+   "quote": "Net financial assets 26,821 11,791 2,228 1,356 3,090 45,286",
+   "page": 304,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  },
+  {
+   "symbol": "INFY",
+   "type": "currency",
+   "factor": "gbp",
+   "direction": null,
+   "amount": 26.0,
+   "unit": "crore",
+   "amount_crore": 26.0,
+   "hedged": null,
+   "quote": "In United Kingdom Pound Sterling 26 284 78 818",
+   "page": 226,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  },
+  {
+   "symbol": "INFY",
+   "type": "currency",
+   "factor": "usd",
+   "direction": null,
+   "amount": 26821.0,
+   "unit": "crore",
+   "amount_crore": 26821.0,
+   "hedged": null,
+   "quote": "Net financial assets 26,821 11,791 2,228 1,356 3,090 45,286",
+   "page": 304,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  }
+ ],
+ "items": [
+  {
+   "symbol": "INFY",
+   "type": "currency",
+   "factor": "eur",
+   "direction": null,
+   "amount": 11791.0,
+   "unit": "crore",
+   "amount_crore": 11791.0,
+   "hedged": null,
+   "quote": "Net financial assets 26,821 11,791 2,228 1,356 3,090 45,286",
+   "page": 304,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  },
+  {
+   "symbol": "INFY",
+   "type": "currency",
+   "factor": "gbp",
+   "direction": null,
+   "amount": 26.0,
+   "unit": "crore",
+   "amount_crore": 26.0,
+   "hedged": null,
+   "quote": "In United Kingdom Pound Sterling 26 284 78 818",
+   "page": 226,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  },
+  {
+   "symbol": "INFY",
+   "type": "currency",
+   "factor": "usd",
+   "direction": null,
+   "amount": 26821.0,
+   "unit": "crore",
+   "amount_crore": 26821.0,
+   "hedged": null,
+   "quote": "Net financial assets 26,821 11,791 2,228 1,356 3,090 45,286",
+   "page": 304,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  }
+ ]
+}

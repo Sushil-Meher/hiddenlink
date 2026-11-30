@@ -1,0 +1,131 @@
+{
+ "symbol": "BAJAJ-AUTO",
+ "sha256": "4debb786700237a601a7358363cdcdf00519f8c45e818461af59b3c69819d70d",
+ "pages": 300,
+ "stats": {
+  "pages": 7,
+  "proposed": 10,
+  "rejected": 6,
+  "reasons": {
+   "factor not recognised": 2,
+   "quote is not on the page": 3,
+   "quote does not mention the factor": 1
+  },
+  "truncated": 0
+ },
+ "revenue": {
+  "amount": 50994.55,
+  "unit": "crore",
+  "crore": 50994.55,
+  "page": 234
+ },
+ "all": [
+  {
+   "symbol": "BAJAJ-AUTO",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": null,
+   "amount": 12.0,
+   "unit": "crore",
+   "amount_crore": 12.0,
+   "hedged": null,
+   "quote": "Term loan 12 29-Feb-28 8.40% 487.49",
+   "page": 260,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
+   "type": "currency",
+   "factor": "usd",
+   "direction": null,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "The Company has significant exports and is therefore exposed to foreign exchange risk arising from foreign currency transactions, primarily with respect to the US$.",
+   "page": 202,
+   "grade": "C",
+   "method": "model",
+   "status": "review"
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": -1,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "The Company undertakes such transactions for hedging interest/foreign exchange risk on borrowings.",
+   "page": 261,
+   "grade": "C",
+   "method": "model",
+   "status": "review"
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": -1,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "The notional amount for IRS represents underlying India currency borrowings for which the Company has entered to hedge the variable interest rate risks.",
+   "page": 261,
+   "grade": "C",
+   "method": "model",
+   "status": "review"
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
+   "type": "currency",
+   "factor": "usd",
+   "direction": null,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "The Group has significant exports and is therefore exposed to foreign exchange risk arising from foreign currency transactions, primarily with respect to the US$.",
+   "page": 278,
+   "grade": "C",
+   "method": "model",
+   "status": "review"
+  }
+ ],
+ "items": [
+  {
+   "symbol": "BAJAJ-AUTO",
+   "type": "interest_rate",
+   "factor": "interest_rate",
+   "direction": -1,
+   "amount": 12.0,
+   "unit": "crore",
+   "amount_crore": 12.0,
+   "hedged": null,
+   "quote": "Term loan 12 29-Feb-28 8.40% 487.49",
+   "page": 260,
+   "grade": "A",
+   "method": "row",
+   "status": "accept"
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
+   "type": "currency",
+   "factor": "usd",
+   "direction": null,
+   "amount": null,
+   "unit": null,
+   "amount_crore": null,
+   "hedged": null,
+   "quote": "The Group has significant exports and is therefore exposed to foreign exchange risk arising from foreign currency transactions, primarily with respect to the US$.",
+   "page": 278,
+   "grade": "C",
+   "method": "model",
+   "status": "review"
+  }
+ ]
+}

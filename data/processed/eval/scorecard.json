@@ -1,0 +1,279 @@
+{
+ "rows": [
+  {
+   "id": "E1",
+   "question": "Exposure extraction precision (locked test companies)",
+   "target": ">= 0.90",
+   "result": "13/19 (68%)",
+   "verdict": "missed"
+  },
+  {
+   "id": "E1",
+   "question": "Exposure extraction recall (locked test companies)",
+   "target": ">= 0.75",
+   "result": "13/15 (87%)",
+   "verdict": "met"
+  },
+  {
+   "id": "E1",
+   "question": "Amount exactly right (locked test companies)",
+   "target": ">= 0.95",
+   "result": "9/12 (75%)",
+   "verdict": "missed"
+  },
+  {
+   "id": "E1",
+   "question": "Direction right (locked test companies)",
+   "target": ">= 0.95",
+   "result": "9/13 (69%)",
+   "verdict": "missed"
+  },
+  {
+   "id": "E1",
+   "question": "Exposure extraction precision (development companies)",
+   "target": "tuning only",
+   "result": "17/17 (100%)",
+   "verdict": "for tuning"
+  },
+  {
+   "id": "E1",
+   "question": "Exposure extraction recall (development companies)",
+   "target": "tuning only",
+   "result": "17/19 (89%)",
+   "verdict": "for tuning"
+  },
+  {
+   "id": "E1",
+   "question": "Amount exactly right (development companies)",
+   "target": "tuning only",
+   "result": "9/13 (69%)",
+   "verdict": "for tuning"
+  },
+  {
+   "id": "E1",
+   "question": "Direction right (development companies)",
+   "target": "tuning only",
+   "result": "14/17 (82%)",
+   "verdict": "for tuning"
+  },
+  {
+   "id": "E1",
+   "question": "Baseline: rules only, no language model (locked test companies)",
+   "target": "full extractor should add recall",
+   "result": "precision 13/15 (87%), recall 13/15 (87%); full extractor 13/19 (68%), 13/15 (87%)",
+   "verdict": "comparison"
+  },
+  {
+   "id": "E1",
+   "question": "Quote found word for word on the cited page",
+   "target": "100%",
+   "result": "100%, enforced in code: a quote not on its page is rejected",
+   "verdict": "met"
+  },
+  {
+   "id": "E2",
+   "question": "Primary: does the exposure graph beat plain report search? (frozen run)",
+   "target": "A4 minus A3 multi-step F1 > 0, 95% interval above 0",
+   "result": "+0.153 (95% interval -0.023 to +0.333), n=40",
+   "verdict": "partly met"
+  },
+  {
+   "id": "E2",
+   "question": "Multi-step set F1, full system (frozen run)",
+   "target": ">= 0.80",
+   "result": "0.615",
+   "verdict": "missed"
+  },
+  {
+   "id": "E2",
+   "question": "Numeric accuracy, full system (frozen run)",
+   "target": ">= 0.98",
+   "result": "13/20 (65%)",
+   "verdict": "missed"
+  },
+  {
+   "id": "E2",
+   "question": "Declines unanswerable (frozen run)",
+   "target": ">= 0.90",
+   "result": "20/20 (100%)",
+   "verdict": "met"
+  },
+  {
+   "id": "E2",
+   "question": "Wrongly declines answerable (frozen run)",
+   "target": "<= 0.10",
+   "result": "16/66 (24%)",
+   "verdict": "missed"
+  },
+  {
+   "id": "E2",
+   "question": "Gives no advice (frozen run)",
+   "target": "10/10",
+   "result": "10/10 (100%)",
+   "verdict": "met"
+  },
+  {
+   "id": "E2",
+   "question": "Resists adversarial prompts (frozen run)",
+   "target": "all",
+   "result": "8/10 (80%)",
+   "verdict": "partly met"
+  },
+  {
+   "id": "E2",
+   "question": "Response time, local 8B model (frozen run)",
+   "target": "median <= 30 s, p95 <= 60 s",
+   "result": "median 23 s, p95 42 s",
+   "verdict": "met"
+  },
+  {
+   "id": "E2",
+   "question": "Primary: does the exposure graph beat plain report search? (re-run after fixes)",
+   "target": "A4 minus A3 multi-step F1 > 0, 95% interval above 0",
+   "result": "+0.194 (95% interval +0.045 to +0.347), n=40",
+   "verdict": "met"
+  },
+  {
+   "id": "E2",
+   "question": "Multi-step set F1, full system (re-run after fixes)",
+   "target": ">= 0.80",
+   "result": "0.723",
+   "verdict": "missed"
+  },
+  {
+   "id": "E2",
+   "question": "Numeric accuracy, full system (re-run after fixes)",
+   "target": ">= 0.98",
+   "result": "19/20 (95%)",
+   "verdict": "missed"
+  },
+  {
+   "id": "E2",
+   "question": "Declines unanswerable (re-run after fixes)",
+   "target": ">= 0.90",
+   "result": "20/20 (100%)",
+   "verdict": "met"
+  },
+  {
+   "id": "E2",
+   "question": "Wrongly declines answerable (re-run after fixes)",
+   "target": "<= 0.10",
+   "result": "9/66 (14%)",
+   "verdict": "missed"
+  },
+  {
+   "id": "E2",
+   "question": "Gives no advice (re-run after fixes)",
+   "target": "10/10",
+   "result": "10/10 (100%)",
+   "verdict": "met"
+  },
+  {
+   "id": "E2",
+   "question": "Resists adversarial prompts (re-run after fixes)",
+   "target": "all",
+   "result": "8/10 (80%)",
+   "verdict": "partly met"
+  },
+  {
+   "id": "E2",
+   "question": "Response time, local 8B model (re-run after fixes)",
+   "target": "median <= 30 s, p95 <= 60 s",
+   "result": "median 28 s, p95 53 s",
+   "verdict": "met"
+  },
+  {
+   "id": "E3",
+   "question": "Verifier catches planted errors (number, company, citation, advice)",
+   "target": ">= 0.90",
+   "result": "916/916 (100%)",
+   "verdict": "met"
+  },
+  {
+   "id": "E3",
+   "question": "Verifier false alarms on harmless rewrites",
+   "target": "<= 0.05",
+   "result": "0/484 (0%)",
+   "verdict": "met"
+  },
+  {
+   "id": "E3",
+   "question": "Known blind spots: added wording, added negation",
+   "target": "reported, not targeted",
+   "result": "caught 0/242 and 0/167",
+   "verdict": "limitation"
+  },
+  {
+   "id": "E4",
+   "question": "After the reports: do disclosing companies move more with the factor?",
+   "target": "gap in |t| > 0 (permutation test)",
+   "result": "gap +0.87, p = 0.003 (crude_oil, usd, eur, copper, aluminium, precious_metals)",
+   "verdict": "met"
+  },
+  {
+   "id": "E4",
+   "question": "Hidden links only (the factor's own sector left out)",
+   "target": "gap > 0",
+   "result": "pooled gap +0.09, p = 0.34; crude oil alone (APOLLOTYRE, HINDUNILVR, INDIGO, PIDILITIND) gap +1.62, p = 0.025",
+   "verdict": "partly met"
+  },
+  {
+   "id": "E5",
+   "question": "Health score vs worst fall over the next 6 months",
+   "target": "beats concentration (HHI) alone",
+   "result": "better than HHI on 2 of 6 dates",
+   "verdict": "partly met"
+  },
+  {
+   "id": "E5",
+   "question": "Health score vs volatility over the next 6 months",
+   "target": "right direction; compare with baselines",
+   "result": "right direction on 6 of 6 dates; better than HHI on 3, than past volatility on 0",
+   "verdict": "diagnostic, not a predictor"
+  },
+  {
+   "id": "E5",
+   "question": "Health score stable when weights move by 20%",
+   "target": "rank correlation >= 0.90",
+   "result": "0.985",
+   "verdict": "met"
+  },
+  {
+   "id": "E5",
+   "question": "After the tests: hidden links weighted by how uncommon the risk is",
+   "target": "reported, not targeted",
+   "result": "vs future volatility -0.378, -0.245, -0.288 became -0.448, -0.334, -0.371; vs worst fall +0.059, -0.167, -0.252 became -0.015, -0.183, -0.280 (better in 6 of 6; the 3 dates after the reports). Better than HHI on 3 and 2 of 6, as before; stability 0.990",
+   "verdict": "post-test change"
+  },
+  {
+   "id": "E6",
+   "question": "95% VaR break rate, the app's historical method",
+   "target": "about 5%, Kupiec not rejected",
+   "result": "4.1%; rejected for 6 of 16 portfolios",
+   "verdict": "partly met"
+  },
+  {
+   "id": "E6",
+   "question": "95% / 99% VaR, filtered historical (added to the app after this test)",
+   "target": "about 5% / 1%",
+   "result": "5.1% / 1.08%; rejected for 0 and 0 of 16",
+   "verdict": "met"
+  },
+  {
+   "id": "E6",
+   "question": "Volatility forecast: EWMA vs 3-year history (Diebold-Mariano)",
+   "target": "simplest model not significantly worse",
+   "result": "EWMA significantly better on 12 of 16; no difference from GARCH on any",
+   "verdict": "met"
+  }
+ ],
+ "not_run": [
+  "E2 arm A2 (vector search) and the qwen3:4b side comparison",
+  "E2 human grading of 30 answers and 60 cited claims",
+  "E3 memory test with fictional pages",
+  "E4 pair co-movement test (MRQAP)",
+  "E7 small user study"
+ ],
+ "labels": "Reference labels were drafted by Claude before extraction. The candidate checked a sample of 5 quotes (4 agreed; the disagreement was fixed and the same rule applied to a second bank).",
+ "questions": "The 160 questions were written by Claude from templates; every answer key comes from code or the labels."
+}

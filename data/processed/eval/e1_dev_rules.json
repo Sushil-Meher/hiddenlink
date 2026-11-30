@@ -1,0 +1,33 @@
+{
+ "split": "dev",
+ "companies": [
+  "ASIANPAINT",
+  "INDIGO",
+  "APOLLOTYRE",
+  "TCS",
+  "PIDILITIND"
+ ],
+ "precision": [
+  12,
+  12
+ ],
+ "recall": [
+  12,
+  19
+ ],
+ "amount": [
+  8,
+  11
+ ],
+ "direction": [
+  7,
+  12
+ ],
+ "hedge": [
+  12,
+  12
+ ],
+ "note": "Development companies: the extractor was tuned on these, so expect lower on unseen reports.",
+ "method": "rules only (no language model)",
+ "labels": "Drafted by Claude before extraction. The candidate checked a sample of 5 quotes (4 agreed; the disagreement was fixed and the same rule applied to a second bank)."
+}

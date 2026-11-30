@@ -1,0 +1,1 @@
+{"text": "{\"exposures\": [{\"type\": \"commodity\", \"factor\": \"natural rubber\", \"effect_if_factor_rises\": \"hurts\", \"amount\": null, \"hedged_pct\": null, \"quote\": \" -25% Decrease due to higher raw material cost\"}]}", "tool_calls": [], "provider": "ollama", "model": "qwen3:8b", "tokens": 1388, "stop": "stop"}

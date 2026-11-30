@@ -1,0 +1,31 @@
+symbol,name,isin,sector,yahoo,group
+ASIANPAINT,Asian Paints,INE021A01026,Consumer Durables,ASIANPAINT.NS,
+PIDILITIND,Pidilite Industries,INE318A01026,Chemicals,PIDILITIND.NS,
+MRF,MRF,INE883A01011,Auto Components,MRF.NS,
+APOLLOTYRE,Apollo Tyres,INE438A01022,Auto Components,APOLLOTYRE.NS,
+INDIGO,InterGlobe Aviation,INE646L01027,Services,INDIGO.NS,
+RELIANCE,Reliance Industries,INE002A01018,Oil and Gas,RELIANCE.NS,Reliance
+ONGC,Oil and Natural Gas Corporation,INE213A01029,Oil and Gas,ONGC.NS,Government of India
+BPCL,Bharat Petroleum Corporation,INE029A01011,Oil and Gas,BPCL.NS,Government of India
+TATASTEEL,Tata Steel,INE081A01020,Metals and Mining,TATASTEEL.NS,Tata
+HINDALCO,Hindalco Industries,INE038A01020,Metals and Mining,HINDALCO.NS,Aditya Birla
+MARUTI,Maruti Suzuki India,INE585B01010,Automobile,MARUTI.NS,
+BAJAJ-AUTO,Bajaj Auto,INE917I01010,Automobile,BAJAJ-AUTO.NS,Bajaj
+M&M,Mahindra and Mahindra,INE101A01026,Automobile,M&M.NS,Mahindra
+HINDUNILVR,Hindustan Unilever,INE030A01027,FMCG,HINDUNILVR.NS,
+ITC,ITC,INE154A01025,FMCG,ITC.NS,
+NESTLEIND,Nestle India,INE239A01024,FMCG,NESTLEIND.NS,
+BRITANNIA,Britannia Industries,INE216A01030,FMCG,BRITANNIA.NS,
+TCS,Tata Consultancy Services,INE467B01029,Information Technology,TCS.NS,Tata
+INFY,Infosys,INE009A01021,Information Technology,INFY.NS,
+SUNPHARMA,Sun Pharmaceutical Industries,INE044A01036,Healthcare,SUNPHARMA.NS,
+DRREDDY,Dr Reddy's Laboratories,INE089A01031,Healthcare,DRREDDY.NS,
+ULTRACEMCO,UltraTech Cement,INE481G01011,Construction Materials,ULTRACEMCO.NS,Aditya Birla
+LT,Larsen and Toubro,INE018A01030,Construction,LT.NS,
+ADANIPORTS,Adani Ports and SEZ,INE742F01042,Services,ADANIPORTS.NS,Adani
+NTPC,NTPC,INE733E01010,Power,NTPC.NS,Government of India
+COALINDIA,Coal India,INE522F01014,Metals and Mining,COALINDIA.NS,Government of India
+HDFCBANK,HDFC Bank,INE040A01034,Financial Services,HDFCBANK.NS,
+ICICIBANK,ICICI Bank,INE090A01021,Financial Services,ICICIBANK.NS,
+SBIN,State Bank of India,INE062A01020,Financial Services,SBIN.NS,Government of India
+BAJFINANCE,Bajaj Finance,INE296A01032,Financial Services,BAJFINANCE.NS,Bajaj

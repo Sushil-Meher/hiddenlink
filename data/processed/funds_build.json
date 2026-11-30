@@ -1,0 +1,55 @@
+{
+ "funds": {
+  "PPLCF": {
+   "holdings": 101,
+   "equity": 0.9936,
+   "nav": 10.2347,
+   "in_our_30": 0.5456
+  },
+  "NIPLC": {
+   "holdings": 68,
+   "equity": 0.9778,
+   "nav": 107.2694,
+   "in_our_30": 0.5203
+  },
+  "PPFCF": {
+   "holdings": 40,
+   "equity": 0.9122,
+   "nav": 95.7601,
+   "in_our_30": 0.3772
+  },
+  "NIFLX": {
+   "holdings": 86,
+   "equity": 0.9909,
+   "nav": 18.4537,
+   "in_our_30": 0.3392
+  },
+  "NIMID": {
+   "holdings": 101,
+   "equity": 0.9986,
+   "nav": 4912.6258,
+   "in_our_30": 0.035
+  },
+  "NIPHA": {
+   "holdings": 37,
+   "equity": 0.9962,
+   "nav": 671.4437,
+   "in_our_30": 0.1768
+  },
+  "NIN50": {
+   "holdings": 50,
+   "equity": 0.9995,
+   "nav": 47.7287,
+   "in_our_30": 0.6562
+  },
+  "NI5EW": {
+   "holdings": 500,
+   "equity": 0.9982,
+   "nav": 9.584,
+   "in_our_30": 0.0629
+  }
+ },
+ "isins_confirmed_by_funds": "30 of 30",
+ "not_held_by_any_fund": [],
+ "problems": []
+}

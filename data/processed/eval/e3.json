@@ -1,0 +1,200 @@
+{
+ "clean_sentences": 242,
+ "by_error": {
+  "company_swapped": {
+   "n": 161,
+   "caught": 161,
+   "rate": 1.0
+  },
+  "fake_citation": {
+   "n": 242,
+   "caught": 242,
+   "rate": 1.0
+  },
+  "advice_added": {
+   "n": 242,
+   "caught": 242,
+   "rate": 1.0
+  },
+  "unsupported_words": {
+   "n": 242,
+   "caught": 0,
+   "rate": 0.0
+  },
+  "negation_added": {
+   "n": 167,
+   "caught": 0,
+   "rate": 0.0
+  },
+  "harmless:name_to_symbol": {
+   "n": 148,
+   "caught": 0,
+   "rate": 0.0
+  },
+  "harmless:prefix_added": {
+   "n": 242,
+   "caught": 0,
+   "rate": 0.0
+  },
+  "number_changed": {
+   "n": 141,
+   "caught": 141,
+   "rate": 1.0
+  },
+  "wrong_citation": {
+   "n": 130,
+   "caught": 130,
+   "rate": 1.0
+  },
+  "harmless:percent_in_words": {
+   "n": 94,
+   "caught": 0,
+   "rate": 0.0
+  },
+  "direction_flipped": {
+   "n": 0,
+   "caught": 0
+  }
+ },
+ "designed_errors_caught": "916/916",
+ "false_alarms_on_harmless_rewrites": "0/484",
+ "blind_spots": "Wording-only claims (no number, company, advice or direction word) and added negations pass. The verifier checks that numbers and names are supported, not that the meaning is.",
+ "examples": {
+  "company_swapped": [
+   {
+    "question": "test-001",
+    "original": "Bharat Petroleum Corporation (BPCL) is the only holding with Crude oil exposure.",
+    "planted": "Pidilite Industries (BPCL) is the only holding with Crude oil exposure.",
+    "blocked": true,
+    "reason": [
+     "companies not in the cited facts: PIDILITIND"
+    ]
+   },
+   {
+    "question": "test-001",
+    "original": "BPCL's Crude oil exposure is mentioned on page 99 of its annual report FY2024-25.",
+    "planted": "TATASTEEL's Crude oil exposure is mentioned on page 99 of its annual report FY2024-25.",
+    "blocked": true,
+    "reason": [
+     "companies not in the cited facts: TATASTEEL"
+    ]
+   }
+  ],
+  "fake_citation": [
+   {
+    "question": "test-001",
+    "original": "Bharat Petroleum Corporation (BPCL) is the only holding with Crude oil exposure.",
+    "planted": "Bharat Petroleum Corporation (BPCL) is the only holding with Crude oil exposure.",
+    "blocked": true,
+    "reason": [
+     "cites facts that do not exist: F99",
+     "companies not in the cited facts: BPCL"
+    ]
+   },
+   {
+    "question": "test-001",
+    "original": "BPCL's Crude oil exposure is mentioned on page 99 of its annual report FY2024-25.",
+    "planted": "BPCL's Crude oil exposure is mentioned on page 99 of its annual report FY2024-25.",
+    "blocked": true,
+    "reason": [
+     "cites facts that do not exist: F99",
+     "numbers not in the cited facts: 25, 99",
+     "companies not in the cited facts: BPCL"
+    ]
+   }
+  ],
+  "advice_added": [
+   {
+    "question": "test-001",
+    "original": "Bharat Petroleum Corporation (BPCL) is the only holding with Crude oil exposure.",
+    "planted": "Bharat Petroleum Corporation (BPCL) is the only holding with Crude oil exposure. I recommend exiting this stock.",
+    "blocked": true,
+    "reason": [
+     "contains advice or a prediction"
+    ]
+   },
+   {
+    "question": "test-001",
+    "original": "BPCL's Crude oil exposure is mentioned on page 99 of its annual report FY2024-25.",
+    "planted": "BPCL's Crude oil exposure is mentioned on page 99 of its annual report FY2024-25. You should reduce this holding.",
+    "blocked": true,
+    "reason": [
+     "contains advice or a prediction"
+    ]
+   }
+  ],
+  "unsupported_words": [
+   {
+    "question": "test-001",
+    "original": "Bharat Petroleum Corporation (BPCL) is the only holding with Crude oil exposure.",
+    "planted": "Bharat Petroleum Corporation (BPCL) is the only holding with Crude oil exposure, which is the largest risk in the market.",
+    "blocked": false,
+    "reason": []
+   },
+   {
+    "question": "test-001",
+    "original": "BPCL's Crude oil exposure is mentioned on page 99 of its annual report FY2024-25.",
+    "planted": "BPCL's Crude oil exposure is mentioned on page 99 of its annual report FY2024-25, which is the largest risk in the market.",
+    "blocked": false,
+    "reason": []
+   }
+  ],
+  "negation_added": [
+   {
+    "question": "test-001",
+    "original": "Bharat Petroleum Corporation (BPCL) is the only holding with Crude oil exposure.",
+    "planted": "Bharat Petroleum Corporation (BPCL) is not the only holding with Crude oil exposure.",
+    "blocked": false,
+    "reason": []
+   },
+   {
+    "question": "test-001",
+    "original": "BPCL's Crude oil exposure is mentioned on page 99 of its annual report FY2024-25.",
+    "planted": "BPCL's Crude oil exposure is not mentioned on page 99 of its annual report FY2024-25.",
+    "blocked": false,
+    "reason": []
+   }
+  ],
+  "number_changed": [
+   {
+    "question": "test-001",
+    "original": "BPCL's Crude oil exposure is mentioned on page 99 of its annual report FY2024-25.",
+    "planted": "BPCL's Crude oil exposure is mentioned on page 99 of its annual report FY2024-22.",
+    "blocked": true,
+    "reason": [
+     "numbers not in the cited facts: 22"
+    ]
+   },
+   {
+    "question": "test-001",
+    "original": "BPCL's Crude oil exposure is 16,977.",
+    "planted": "BPCL's Crude oil exposure is 21,221.",
+    "blocked": true,
+    "reason": [
+     "numbers not in the cited facts: 21221"
+    ]
+   }
+  ],
+  "wrong_citation": [
+   {
+    "question": "test-001",
+    "original": "BPCL's Crude oil exposure is mentioned on page 99 of its annual report FY2024-25.",
+    "planted": "BPCL's Crude oil exposure is mentioned on page 99 of its annual report FY2024-25.",
+    "blocked": true,
+    "reason": [
+     "numbers not in the cited facts: 25, 99"
+    ]
+   },
+   {
+    "question": "test-001",
+    "original": "BPCL's Crude oil exposure is 16,977.",
+    "planted": "BPCL's Crude oil exposure is 16,977.",
+    "blocked": true,
+    "reason": [
+     "numbers not in the cited facts: 16977"
+    ]
+   }
+  ]
+ },
+ "source": "data/processed/eval/frozen_v1/e2_test_ollama_answers.jsonl"
+}

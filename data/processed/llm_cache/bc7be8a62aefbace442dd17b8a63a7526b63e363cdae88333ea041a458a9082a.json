@@ -1,0 +1,1 @@
+{"text": "{\"exposures\": [{\"type\": \"currency\", \"factor\": \"USD\", \"effect_if_factor_rises\": \"hurts\", \"amount\": null, \"hedged_pct\": null, \"quote\": \"Rupee depreciating against the Dollar.\"}]}", "tool_calls": [], "provider": "ollama", "model": "qwen3:8b", "tokens": 1358, "stop": "stop"}
